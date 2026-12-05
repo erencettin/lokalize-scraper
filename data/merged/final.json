@@ -123690,85 +123690,6 @@
     "fetched_at": null
   },
   {
-    "title": "Flört",
-    "description": "Flört",
-    "type": "experience",
-    "city_name": "Istanbul",
-    "image_url": null,
-    "occurrences": [
-      {
-        "start_at_utc": "2026-12-05T11:00:00Z",
-        "local_date": "2026-12-05",
-        "local_time": "14:00",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Resmi Belediye Etkinlik Kaynagi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "MunicipalRSS",
-            "external_id": "rss-636d25ddb573dcb3",
-            "title": "Flört",
-            "description": null,
-            "source_url": "https://kultur.istanbul/etkinlik/flort/",
-            "deep_link_url": null,
-            "price": {
-              "min_value": null,
-              "max_value": null,
-              "text": "Fiyat bilgisi yok",
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": true,
-              "resolution": {
-                "strategy": "municipal_rss_text_scan_all_candidates_unknown",
-                "confidence": 0.0,
-                "legal_mode": "public_feed",
-                "source": "municipal_rss_feed",
-                "is_authoritative": false,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": "Feed text parsing; set unknown when explicit price is absent."
-              }
-            },
-            "ticket_status": "unknown",
-            "ticket_url": null,
-            "sales_start_at": null,
-            "brand_name": null,
-            "is_official_seller": null
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "Istanbul Belediyesi",
-    "source": "unknown",
-    "provider": "İBB",
-    "providers": [
-      "MunicipalRSS"
-    ],
-    "provider_tags": [
-      "İBB"
-    ],
-    "provider_label": "İBB",
-    "source_urls": [
-      "https://kultur.istanbul/etkinlik/flort/"
-    ],
-    "external_id": null,
-    "category": null,
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
     "title": "Işık ve Gölge Oyunu Atölyesi",
     "description": "Işık ve Gölge Oyunu Atölyesi",
     "type": "experience",
@@ -123912,164 +123833,6 @@
     "provider_label": "İBB",
     "source_urls": [
       "https://kultur.istanbul/etkinlik/terasta-caz/"
-    ],
-    "external_id": null,
-    "category": null,
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "Yetişkin Atölyeleri",
-    "description": "Yetişkin Atölyeleri",
-    "type": "experience",
-    "city_name": "Istanbul",
-    "image_url": null,
-    "occurrences": [
-      {
-        "start_at_utc": "2026-12-05T12:00:00Z",
-        "local_date": "2026-12-05",
-        "local_time": "15:00",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Resmi Belediye Etkinlik Kaynagi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "MunicipalRSS",
-            "external_id": "rss-5ce0759b08738aef",
-            "title": "Yetişkin Atölyeleri",
-            "description": null,
-            "source_url": "https://kultur.istanbul/etkinlik/yetiskin-atolyeleri/",
-            "deep_link_url": null,
-            "price": {
-              "min_value": null,
-              "max_value": null,
-              "text": "Fiyat bilgisi yok",
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": true,
-              "resolution": {
-                "strategy": "municipal_rss_text_scan_all_candidates_unknown",
-                "confidence": 0.0,
-                "legal_mode": "public_feed",
-                "source": "municipal_rss_feed",
-                "is_authoritative": false,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": "Feed text parsing; set unknown when explicit price is absent."
-              }
-            },
-            "ticket_status": "unknown",
-            "ticket_url": null,
-            "sales_start_at": null,
-            "brand_name": null,
-            "is_official_seller": null
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "Istanbul Belediyesi",
-    "source": "unknown",
-    "provider": "İBB",
-    "providers": [
-      "MunicipalRSS"
-    ],
-    "provider_tags": [
-      "İBB"
-    ],
-    "provider_label": "İBB",
-    "source_urls": [
-      "https://kultur.istanbul/etkinlik/yetiskin-atolyeleri/"
-    ],
-    "external_id": null,
-    "category": null,
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "Çocuk Atölyeleri",
-    "description": "Çocuk Atölyeleri",
-    "type": "experience",
-    "city_name": "Istanbul",
-    "image_url": null,
-    "occurrences": [
-      {
-        "start_at_utc": "2026-12-05T10:30:00Z",
-        "local_date": "2026-12-05",
-        "local_time": "13:30",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Resmi Belediye Etkinlik Kaynagi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "MunicipalRSS",
-            "external_id": "rss-7607316c1db2449d",
-            "title": "Çocuk Atölyeleri",
-            "description": null,
-            "source_url": "https://kultur.istanbul/etkinlik/cocuk-atolyeleri-3/",
-            "deep_link_url": null,
-            "price": {
-              "min_value": null,
-              "max_value": null,
-              "text": "Fiyat bilgisi yok",
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": true,
-              "resolution": {
-                "strategy": "municipal_rss_text_scan_all_candidates_unknown",
-                "confidence": 0.0,
-                "legal_mode": "public_feed",
-                "source": "municipal_rss_feed",
-                "is_authoritative": false,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": "Feed text parsing; set unknown when explicit price is absent."
-              }
-            },
-            "ticket_status": "unknown",
-            "ticket_url": null,
-            "sales_start_at": null,
-            "brand_name": null,
-            "is_official_seller": null
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "Istanbul Belediyesi",
-    "source": "unknown",
-    "provider": "İBB",
-    "providers": [
-      "MunicipalRSS"
-    ],
-    "provider_tags": [
-      "İBB"
-    ],
-    "provider_label": "İBB",
-    "source_urls": [
-      "https://kultur.istanbul/etkinlik/cocuk-atolyeleri-3/"
     ],
     "external_id": null,
     "category": null,
@@ -124386,119 +124149,6 @@
     "provider_label": "Fatih Belediyesi",
     "source_urls": [
       "https://www.fatih.bel.tr/tr/main/kultursanat/etkinlik/genclik-orkestrasi-yil-sonu-konseri/2015"
-    ],
-    "external_id": null,
-    "category": null,
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "buyulu orman ve altin havuc",
-    "description": "Daha Fazla",
-    "type": "experience",
-    "city_name": "Istanbul",
-    "image_url": "https://www.beylikduzu.istanbul/Content/company/logo/img-6644fd46.svg",
-    "occurrences": [
-      {
-        "start_at_utc": "2026-12-05T12:00:00Z",
-        "local_date": "2026-12-05",
-        "local_time": "15:00",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Beylikdüzü Belediyesi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "MunicipalWeb",
-            "external_id": "web-c5997a9963e2f35e",
-            "title": "buyulu orman ve altin havuc",
-            "description": null,
-            "source_url": "https://www.beylikduzu.istanbul/etkinlik/670/buyulu-orman-ve-altin-havuc-",
-            "deep_link_url": null,
-            "price": {
-              "min_value": null,
-              "max_value": null,
-              "text": "Fiyat bilgisi yok",
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": true,
-              "resolution": {
-                "strategy": "municipal_web_text_scan_all_candidates_unknown",
-                "confidence": 0.0,
-                "legal_mode": "public_web_text",
-                "source": "municipal_web:https://www.beylikduzu.istanbul",
-                "is_authoritative": false,
-                "is_derived": false,
-                "requires_terms_review": true,
-                "note": "Public web page text parsing. Verify terms/robots per domain."
-              }
-            },
-            "ticket_status": "unknown",
-            "ticket_url": "MunicipalWeb|https://www.beylikduzu.istanbul/etkinlik/670/buyulu-orman-ve-altin-havuc-",
-            "sales_start_at": null,
-            "brand_name": null,
-            "is_official_seller": null
-          },
-          {
-            "provider": "Biletinial",
-            "external_id": "18833347",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 493.0,
-              "max_value": 493.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "Beylikdüzü Belediyesi",
-    "source": "unknown",
-    "provider": "Beylikdüzü Belediyesi, Biletinial",
-    "providers": [
-      "MunicipalWeb",
-      "Biletinial"
-    ],
-    "provider_tags": [
-      "Beylikdüzü Belediyesi",
-      "Biletinial"
-    ],
-    "provider_label": "Beylikdüzü Belediyesi, Biletinial",
-    "source_urls": [
-      "https://www.beylikduzu.istanbul/etkinlik/670/buyulu-orman-ve-altin-havuc-",
-      "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler"
     ],
     "external_id": null,
     "category": null,
@@ -125086,6 +124736,85 @@
     "provider_label": "Beylikdüzü Belediyesi",
     "source_urls": [
       "https://www.beylikduzu.istanbul/etkinlik/677/kubilay-qb-tuncer-sihirli-bir-gosteri"
+    ],
+    "external_id": null,
+    "category": null,
+    "address": null,
+    "venue": null,
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": null,
+    "longitude": null,
+    "fetched_at": null
+  },
+  {
+    "title": "nese i muhabbet",
+    "description": "Daha Fazla",
+    "type": "experience",
+    "city_name": "Istanbul",
+    "image_url": "https://www.beylikduzu.istanbul/Content/company/logo/img-6644fd46.svg",
+    "occurrences": [
+      {
+        "start_at_utc": "2026-12-12T17:30:00Z",
+        "local_date": "2026-12-12",
+        "local_time": "20:30",
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Beylikdüzü Belediyesi",
+        "district": null,
+        "sources": [
+          {
+            "provider": "MunicipalWeb",
+            "external_id": "web-9a792a6412a02b72",
+            "title": "nese i muhabbet",
+            "description": null,
+            "source_url": "https://www.beylikduzu.istanbul/etkinlik/678/nese-i-muhabbet",
+            "deep_link_url": null,
+            "price": {
+              "min_value": null,
+              "max_value": null,
+              "text": "Fiyat bilgisi yok",
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": true,
+              "resolution": {
+                "strategy": "municipal_web_text_scan_all_candidates_unknown",
+                "confidence": 0.0,
+                "legal_mode": "public_web_text",
+                "source": "municipal_web:https://www.beylikduzu.istanbul",
+                "is_authoritative": false,
+                "is_derived": false,
+                "requires_terms_review": true,
+                "note": "Public web page text parsing. Verify terms/robots per domain."
+              }
+            },
+            "ticket_status": "unknown",
+            "ticket_url": "MunicipalWeb|https://www.beylikduzu.istanbul/etkinlik/678/nese-i-muhabbet",
+            "sales_start_at": null,
+            "brand_name": null,
+            "is_official_seller": null
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "Beylikdüzü Belediyesi",
+    "source": "unknown",
+    "provider": "Beylikdüzü Belediyesi",
+    "providers": [
+      "MunicipalWeb"
+    ],
+    "provider_tags": [
+      "Beylikdüzü Belediyesi"
+    ],
+    "provider_label": "Beylikdüzü Belediyesi",
+    "source_urls": [
+      "https://www.beylikduzu.istanbul/etkinlik/678/nese-i-muhabbet"
     ],
     "external_id": null,
     "category": null,
@@ -288504,6 +288233,273 @@
     "fetched_at": null
   },
   {
+    "title": "Büyülü Orman ve Altın Havuç",
+    "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+    "type": "kids",
+    "city_name": "İstanbul",
+    "image_url": "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/46430/Reklam-3efa6411875c4f08aecd16385e000ba0.jpg",
+    "occurrences": [
+      {
+        "start_at_utc": "2026-12-05T12:00:00Z",
+        "local_date": "2026-12-05",
+        "local_time": "15:00",
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Beylikdüzü Atatürk Kültür ve Sanat Merkezi",
+        "district": null,
+        "sources": [
+          {
+            "provider": "Biletinial",
+            "external_id": "18833347",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 493.0,
+              "max_value": 493.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          }
+        ]
+      },
+      {
+        "start_at_utc": "2026-12-19T10:00:00Z",
+        "local_date": "2026-12-19",
+        "local_time": "13:00",
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Süleyman Seba Kültür Merkezi",
+        "district": null,
+        "sources": [
+          {
+            "provider": "Biletinial",
+            "external_id": "18854538",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 548.0,
+              "max_value": 548.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          }
+        ]
+      },
+      {
+        "start_at_utc": "2026-12-20T10:00:00Z",
+        "local_date": "2026-12-20",
+        "local_time": "13:00",
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "BAOB Sahne, Bursa",
+        "district": null,
+        "sources": [
+          {
+            "provider": "Biletinial",
+            "external_id": "18854775",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 493.0,
+              "max_value": 493.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          },
+          {
+            "provider": "Biletinial",
+            "external_id": "18854778",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 493.0,
+              "max_value": 493.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          }
+        ]
+      },
+      {
+        "start_at_utc": "2026-12-24T11:30:00Z",
+        "local_date": "2026-12-24",
+        "local_time": "14:30",
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Kale Okulları Konferans Salonu",
+        "district": null,
+        "sources": [
+          {
+            "provider": "Biletinial",
+            "external_id": "18967906",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 448.0,
+              "max_value": 448.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          },
+          {
+            "provider": "Biletinial",
+            "external_id": "18967914",
+            "title": "Büyülü Orman ve Altın Havuç",
+            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
+            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 448.0,
+              "max_value": 448.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "Biletinial",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
+            "sales_start_at": null,
+            "brand_name": "Biletinial",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "Biletinial",
+    "source": "Biletinial",
+    "provider": "Biletinial",
+    "providers": [
+      "Biletinial"
+    ],
+    "provider_tags": [
+      "Biletinial"
+    ],
+    "provider_label": "Biletinial",
+    "source_urls": [
+      "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler"
+    ],
+    "external_id": "18833347",
+    "category": "kids",
+    "address": null,
+    "venue": "Beylikdüzü Atatürk Kültür ve Sanat Merkezi",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": null,
+    "longitude": null,
+    "fetched_at": null
+  },
+  {
     "title": "Nasrettin Hoca Masal Yolcusu",
     "description": "Tiyatro Oyunu Oyunumuz T.C. Kültür ve Turizm Bakanlığı’nın maddi katkılarıyla hazırlanmıştır. Oyunumuz pedagog onaylıdır. 0–2 yaş arası çocuklarımız misafirimizdir. Yüzyıllardır fıkraları ve hikâyeleriyle dilden dile aktarılan Nasreddin Hoca, ince zekâsı ve kendine özgü mizahıyla bu kez çocuklarla sahnede buluşuyor. Nasreddin Hoca, çok sevdiği eşeğiyle pazarın yolunu tutar. Göl kenarına geldiklerinde Hoca yine kendine özgü bir işe koyulur: gölü mayalamaya çalışır. Tam bu sırada yolları Sakar ve Bilmiş’le kesişir. İki kafadarın gözü Hoca’nın eşeğindedir. Onu kaçırıp pazarda satmak için bir plan kurarlar. Hoca’nın kısa süreliğine ayrılmasını fırsat bilen iki kafadar harekete geçer. Eşeğinin kaçırıldığını anlayan Nasreddin Hoca’nın ise onlara vereceği bir ders vardır. Altın rengine boyanmış taşlar ve gizemli bir kuyu, Hoca’nın zekice planının parçaları olur. Peki Sakar ve Bilmiş, Nasreddin Hoca’nın oyununa gelecek mi? Eşek yeniden Hoca’ya kavuşabilecek mi? Gizemli kuyunun sırrı ne? Nasreddin Hoca Masal Yolcusu Müzikali; profesyonel oyuncu kadrosu, oyuna özel hazırlanan dekorları ve özgün müzikleriyle çocukları eğlenceli, interaktif ve renkli bir sahne macerasına davet ediyor.",
     "type": "kids",
@@ -305484,231 +305480,6 @@
     "category": "kids",
     "address": null,
     "venue": "Sahne Dragos",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "Büyülü Orman ve Altın Havuç",
-    "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-    "type": "kids",
-    "city_name": "İstanbul",
-    "image_url": "https://b6s54eznn8xq.merlincdn.net/Uploads/ImageEntries/Event/46430/Reklam-3efa6411875c4f08aecd16385e000ba0.jpg",
-    "occurrences": [
-      {
-        "start_at_utc": "2026-12-19T10:00:00Z",
-        "local_date": "2026-12-19",
-        "local_time": "13:00",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Süleyman Seba Kültür Merkezi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "Biletinial",
-            "external_id": "18854538",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 548.0,
-              "max_value": 548.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          }
-        ]
-      },
-      {
-        "start_at_utc": "2026-12-20T10:00:00Z",
-        "local_date": "2026-12-20",
-        "local_time": "13:00",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "BAOB Sahne, Bursa",
-        "district": null,
-        "sources": [
-          {
-            "provider": "Biletinial",
-            "external_id": "18854775",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 493.0,
-              "max_value": 493.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          },
-          {
-            "provider": "Biletinial",
-            "external_id": "18854778",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 493.0,
-              "max_value": 493.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          }
-        ]
-      },
-      {
-        "start_at_utc": "2026-12-24T11:30:00Z",
-        "local_date": "2026-12-24",
-        "local_time": "14:30",
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Kale Okulları Konferans Salonu",
-        "district": null,
-        "sources": [
-          {
-            "provider": "Biletinial",
-            "external_id": "18967906",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 448.0,
-              "max_value": 448.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          },
-          {
-            "provider": "Biletinial",
-            "external_id": "18967914",
-            "title": "Büyülü Orman ve Altın Havuç",
-            "description": "Tiyatro Oyunu (Sahnemizde kullanılan ışık efektleri epilepsi hastaları için sakıncalı olabilir. Ayrıca, kar ve sis makineleri kullanıldığı için astım veya benzeri solunum hassasiyeti olan izleyicilerin en ön sıraları tercih etmemeleri önerilir.) Rubi ve Robi adındaki kardeşler, aileleriyle ormanda tatile çıkarlar. Ormanda gezerken, Sir Tavşan ile karşılaşırlar. Sir Tavşan, çocuklardan büyülü ormandan altın havucu getirmelerini ister. Bu sırada, Rubi ve Robi, Sir Tavşan’ın tuzağına düşerek kaybolurlar ve macera dolu bir yolculuğa başlarlar. Birbirlerine olan sevgileri ve fedakarlıkları sayesinde altın havuca ulaşırlar. Sir Tavşan da bir aileye sahip olmanın önemini anlar ve Rubi ile Robi'yi ailelerine kavuşturur. Sir Tavşan, sonunda gerçek bir aile bulmuş olur. Bu oyun bir aile etkinliğidir! Çocukların hayal gücünü besleyen renkli ve büyülü bir dünya sunarken, yetişkinlerin de keyif alabileceği ince mizah unsurları içeriyor. Çocuklar kendilerine hitap eden hikayeyle büyülenirken, ebeveynler de oyun boyunca sıkılmadan eğlencenin bir parçası olabiliyor. Çocuk psikoloğu onaylıdır.",
-            "source_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 448.0,
-              "max_value": 448.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "Biletinial",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler?utm_source=affiliate&utm_medium=affiliate-partner&utm_campaign=buy-ticket&utm_content=lokalize&a_aid=lokalize",
-            "sales_start_at": null,
-            "brand_name": "Biletinial",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "Biletinial",
-    "source": "Biletinial",
-    "provider": "Biletinial",
-    "providers": [
-      "Biletinial"
-    ],
-    "provider_tags": [
-      "Biletinial"
-    ],
-    "provider_label": "Biletinial",
-    "source_urls": [
-      "https://biletinial.com/tr-tr/tiyatro/tavsan-kardesler"
-    ],
-    "external_id": "18854538",
-    "category": "kids",
-    "address": null,
-    "venue": "Süleyman Seba Kültür Merkezi",
     "link": null,
     "source_url": null,
     "ticket_info": null,
