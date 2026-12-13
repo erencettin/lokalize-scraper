@@ -2,7 +2,7 @@ name: Bilet.com Sync
 
 on:
   schedule:
-    - cron: "45 */6 * * *"
+    - cron: "45 */12 * * *"
   workflow_dispatch:
 
 concurrency:
