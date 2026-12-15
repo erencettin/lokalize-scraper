@@ -36482,37 +36482,6 @@
             "sales_start_at": "2026-08-27T05:53:00Z",
             "brand_name": null,
             "is_official_seller": null
-          },
-          {
-            "provider": "bilet.com",
-            "external_id": "2472",
-            "title": "Uzi",
-            "description": "Türkçe rapin enerjik isimlerinden Uzi, 20 Ocak'ta Malatya Belediyesi Fuar Merkezi'nde!",
-            "source_url": "https://www.bilet.com/etkinlik/uzi-malatya-buyuksehir-belediyesi-fuar-merkezi",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 900.0,
-              "max_value": 1800.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/uzi-malatya-buyuksehir-belediyesi-fuar-merkezi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
           }
         ]
       }
@@ -36522,19 +36491,16 @@
     "performer_name": "Uzi",
     "organizer_name": null,
     "source": "unknown",
-    "provider": "Ticketmaster, bilet.com",
+    "provider": "Ticketmaster",
     "providers": [
-      "Ticketmaster",
-      "bilet.com"
+      "Ticketmaster"
     ],
     "provider_tags": [
-      "Ticketmaster",
-      "bilet.com"
+      "Ticketmaster"
     ],
-    "provider_label": "Ticketmaster, bilet.com",
+    "provider_label": "Ticketmaster",
     "source_urls": [
-      "https://ticketmaster.evyy.net/c/7294156/2038774/23908?u=https%3A%2F%2Fwww.biletix.com%2Fperformance%2F5DRU9%2F001%2FTURKIYE%2Ftr&utm_medium=affiliate",
-      "https://www.bilet.com/etkinlik/uzi-malatya-buyuksehir-belediyesi-fuar-merkezi"
+      "https://ticketmaster.evyy.net/c/7294156/2038774/23908?u=https%3A%2F%2Fwww.biletix.com%2Fperformance%2F5DRU9%2F001%2FTURKIYE%2Ftr&utm_medium=affiliate"
     ],
     "external_id": null,
     "category": null,
@@ -145798,6 +145764,243 @@
     "fetched_at": null
   },
   {
+    "title": "Park Of İstanbul",
+    "description": "İstanbul’un yanı başında Çekmeköy’de orman içerisinde 60 farklı türden 350 canlının yanı sıra bir birinden heyecanlı oyun parkurları ile Park Of İstanbul (POİ) siz adrenalin ve doğa tutkunlarını çağırıyor!",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/park-of-istanbul/park-of-istanbul-yeni.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Park of İstanbul",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "8",
+            "title": "Park Of İstanbul",
+            "description": "İstanbul’un yanı başında Çekmeköy’de orman içerisinde 60 farklı türden 350 canlının yanı sıra bir birinden heyecanlı oyun parkurları ile Park Of İstanbul (POİ) siz adrenalin ve doğa tutkunlarını çağırıyor!",
+            "source_url": "https://www.bilet.com/etkinlik/park-of-istanbul",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 450.0,
+              "max_value": 579.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/park-of-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/park-of-istanbul"
+    ],
+    "external_id": "8",
+    "category": "activity",
+    "address": "Çatalmeşe Mahallesi, 30 Ağustos Cd. Mesire Alanı No:3 Alemdağ – Çekmeköy / İstanbul",
+    "venue": "Park of İstanbul",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.051024,
+    "longitude": 29.248736,
+    "fetched_at": null
+  },
+  {
+    "title": "Olimpik Go Kart",
+    "description": "Türkiye'nin en uzun Gokart Pisti Olimpik Go Kart Biletleri Bilet.com'da!",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/olimpik-gokart/olimpic-gokart.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Olimpik Go Kart",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "22",
+            "title": "Olimpik Go Kart",
+            "description": "Türkiye'nin en uzun Gokart Pisti Olimpik Go Kart Biletleri Bilet.com'da!",
+            "source_url": "https://www.bilet.com/etkinlik/olimpik-gokart",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 699.0,
+              "max_value": 849.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/olimpik-gokart?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/olimpik-gokart"
+    ],
+    "external_id": "22",
+    "category": "activity",
+    "address": "Fevzi Çakmak Mah. Fatih Cad. Bağcılar Olimpik Spor Salonu No:50/A | -2.kat",
+    "venue": "Olimpik Go Kart",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.042139,
+    "longitude": 28.853779,
+    "fetched_at": null
+  },
+  {
+    "title": "Emaar Akvaryum",
+    "description": "Emaar Akvaryum & Sualtı Hayvanat Bahçesi’nde unutulmaz anlar yaşayacağınız, eğlencenin tadını çıkaracağınız bir keşif sizi bekliyor! Emaar Akvaryum ve Sualtı Hayvanat Bahçesi'nde eşsiz bir deneyime hazır olun!",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/emaar-akvaryum/emaar-ekvaryum-yeni.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Emaar AVM",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "11",
+            "title": "Emaar Akvaryum",
+            "description": "Emaar Akvaryum & Sualtı Hayvanat Bahçesi’nde unutulmaz anlar yaşayacağınız, eğlencenin tadını çıkaracağınız bir keşif sizi bekliyor! Emaar Akvaryum ve Sualtı Hayvanat Bahçesi'nde eşsiz bir deneyime hazır olun!",
+            "source_url": "https://www.bilet.com/etkinlik/emaar-akvaryum",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 709.0,
+              "max_value": 769.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/emaar-akvaryum?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/emaar-akvaryum"
+    ],
+    "external_id": "11",
+    "category": "activity",
+    "address": "Ünalan, Libadiye Cd No:88, 34700 Üsküdar/İstanbul",
+    "venue": "Emaar AVM",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.002518,
+    "longitude": 29.070582,
+    "fetched_at": null
+  },
+  {
     "title": "Forest Kemerburgaz",
     "description": "Forest Kemerburgaz kapılarını açılıyor. İndirimli fiyatlar bilet.com'da.",
     "type": "activity",
@@ -145877,11 +146080,11 @@
     "fetched_at": null
   },
   {
-    "title": "Emaar Akvaryum",
-    "description": "Emaar Akvaryum & Sualtı Hayvanat Bahçesi’nde unutulmaz anlar yaşayacağınız, eğlencenin tadını çıkaracağınız bir keşif sizi bekliyor! Emaar Akvaryum ve Sualtı Hayvanat Bahçesi'nde eşsiz bir deneyime hazır olun!",
+    "title": "Aqua Vega Akvaryum",
+    "description": "98 metre uzunluğunda, 120.000 farklı deniz canlısını barındıran, AVM içerisindeki en uzun tünel akvaryumu Aqua Vega Akvaryum biletleri Bilet.com'da.",
     "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/emaar-akvaryum/emaar-ekvaryum-yeni.webp",
+    "city_name": "Ankara",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/aqua-vega-akvaryum/aquavegaakvaryum.png",
     "occurrences": [
       {
         "start_at_utc": null,
@@ -145889,19 +146092,19 @@
         "local_time": null,
         "local_end_time": null,
         "timezone": "Europe/Istanbul",
-        "venue_name": "Emaar AVM",
+        "venue_name": "Aqua Vega Akvaryum",
         "district": null,
         "sources": [
           {
             "provider": "bilet.com",
-            "external_id": "11",
-            "title": "Emaar Akvaryum",
-            "description": "Emaar Akvaryum & Sualtı Hayvanat Bahçesi’nde unutulmaz anlar yaşayacağınız, eğlencenin tadını çıkaracağınız bir keşif sizi bekliyor! Emaar Akvaryum ve Sualtı Hayvanat Bahçesi'nde eşsiz bir deneyime hazır olun!",
-            "source_url": "https://www.bilet.com/etkinlik/emaar-akvaryum",
+            "external_id": "33",
+            "title": "Aqua Vega Akvaryum",
+            "description": "98 metre uzunluğunda, 120.000 farklı deniz canlısını barındıran, AVM içerisindeki en uzun tünel akvaryumu Aqua Vega Akvaryum biletleri Bilet.com'da.",
+            "source_url": "https://www.bilet.com/etkinlik/aqua-vega-akvaryum",
             "deep_link_url": null,
             "price": {
-              "min_value": 659.0,
-              "max_value": 709.0,
+              "min_value": 239.0,
+              "max_value": 309.0,
               "text": null,
               "currency": "TRY",
               "is_free": false,
@@ -145918,7 +146121,7 @@
               }
             },
             "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/emaar-akvaryum?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "ticket_url": "https://www.bilet.com/etkinlik/aqua-vega-akvaryum?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
             "sales_start_at": null,
             "brand_name": "bilet.com",
             "is_official_seller": true
@@ -145940,98 +146143,19 @@
     ],
     "provider_label": "bilet.com",
     "source_urls": [
-      "https://www.bilet.com/etkinlik/emaar-akvaryum"
+      "https://www.bilet.com/etkinlik/aqua-vega-akvaryum"
     ],
-    "external_id": "11",
+    "external_id": "33",
     "category": "activity",
-    "address": "Ünalan, Libadiye Cd No:88, 34700 Üsküdar/İstanbul",
-    "venue": "Emaar AVM",
+    "address": "Akşemsettin, Doğukent Bulvarı Nata Vega Outlet, 06480 Mamak/Ankara",
+    "venue": "Aqua Vega Akvaryum",
     "link": null,
     "source_url": null,
     "ticket_info": null,
     "ticket_url": null,
     "thumbnail_url": null,
-    "latitude": 41.002518,
-    "longitude": 29.070582,
-    "fetched_at": null
-  },
-  {
-    "title": "Olympos Teleferik",
-    "description": "Dünyanın en uzun ikinci, Avrupa'nın ise en uzun Teleferiği olan Olympos Teleferik; Akdeniz'i ve 2365 Metre yüksekliğindeki Tahtalı Dağı'nın zirvesini birleştirmektedir.",
-    "type": "activity",
-    "city_name": "Antalya",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/olympos-teleferik/olympos-teleferik-yeni.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Olympos Teleferik",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "31",
-            "title": "Olympos Teleferik",
-            "description": "Dünyanın en uzun ikinci, Avrupa'nın ise en uzun Teleferiği olan Olympos Teleferik; Akdeniz'i ve 2365 Metre yüksekliğindeki Tahtalı Dağı'nın zirvesini birleştirmektedir.",
-            "source_url": "https://www.bilet.com/etkinlik/olympos-teleferik",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 735.0,
-              "max_value": 1050.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/olympos-teleferik?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/olympos-teleferik"
-    ],
-    "external_id": "31",
-    "category": "activity",
-    "address": "Tekirova Mahallesi Antalya Kumluca Anayolu Caddesi No:2 Kemer/Antalya",
-    "venue": "Olympos Teleferik",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 36.541174,
-    "longitude": 30.487749,
+    "latitude": 39.88787,
+    "longitude": 32.935189,
     "fetched_at": null
   },
   {
@@ -146193,406 +146317,11 @@
     "fetched_at": null
   },
   {
-    "title": "Aqua Vega Akvaryum",
-    "description": "98 metre uzunluğunda, 120.000 farklı deniz canlısını barındıran, AVM içerisindeki en uzun tünel akvaryumu Aqua Vega Akvaryum biletleri Bilet.com'da.",
+    "title": "Olympos Teleferik",
+    "description": "Dünyanın en uzun ikinci, Avrupa'nın ise en uzun Teleferiği olan Olympos Teleferik; Akdeniz'i ve 2365 Metre yüksekliğindeki Tahtalı Dağı'nın zirvesini birleştirmektedir.",
     "type": "activity",
-    "city_name": "Ankara",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/aqua-vega-akvaryum/aquavegaakvaryum.png",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Aqua Vega Akvaryum",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "33",
-            "title": "Aqua Vega Akvaryum",
-            "description": "98 metre uzunluğunda, 120.000 farklı deniz canlısını barındıran, AVM içerisindeki en uzun tünel akvaryumu Aqua Vega Akvaryum biletleri Bilet.com'da.",
-            "source_url": "https://www.bilet.com/etkinlik/aqua-vega-akvaryum",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 239.0,
-              "max_value": 309.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/aqua-vega-akvaryum?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/aqua-vega-akvaryum"
-    ],
-    "external_id": "33",
-    "category": "activity",
-    "address": "Akşemsettin, Doğukent Bulvarı Nata Vega Outlet, 06480 Mamak/Ankara",
-    "venue": "Aqua Vega Akvaryum",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 39.88787,
-    "longitude": 32.935189,
-    "fetched_at": null
-  },
-  {
-    "title": "Funtastic Aquarium İzmir",
-    "description": "İzmir Westpark AVM içerisinde bulunan Funtastic Aquarium İzmir biletleri online özel fiyatlarla sadece bilet.com'da. Ege Bölgesi'nin ilk ve tek akvaryumunda eşsiz bir deneyime hazır mısınız?",
-    "type": "activity",
-    "city_name": "İzmir",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/funtastic-aquarium-izmir/funtastic-akvaryum-yeni.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Funtastic Aquarium İzmir",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "40",
-            "title": "Funtastic Aquarium İzmir",
-            "description": "İzmir Westpark AVM içerisinde bulunan Funtastic Aquarium İzmir biletleri online özel fiyatlarla sadece bilet.com'da. Ege Bölgesi'nin ilk ve tek akvaryumunda eşsiz bir deneyime hazır mısınız?",
-            "source_url": "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 568.65,
-              "max_value": 713.15,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir"
-    ],
-    "external_id": "40",
-    "category": "activity",
-    "address": "R. Şevket İnce Mahallesi, 2148/9 Sokak, No.4 35540 Bayraklı, İzmir",
-    "venue": "Funtastic Aquarium İzmir",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 38.480752,
-    "longitude": 27.178618,
-    "fetched_at": null
-  },
-  {
-    "title": "Dentur Avrasya Boğaz Turu",
-    "description": "Dentur Avrasya Klasik Boğaz Turları Bilet.com'da. Hizmet bedeli ödemeden online biletini güvenle al, QR kod ile gişede beklemeden giriş yap!",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/dentur-avrasya-bogaz-turu/dentur-logo-bogaz-turu.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Dentur Avrasya Kabataş İskelesi",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "49",
-            "title": "Dentur Avrasya Boğaz Turu",
-            "description": "Dentur Avrasya Klasik Boğaz Turları Bilet.com'da. Hizmet bedeli ödemeden online biletini güvenle al, QR kod ile gişede beklemeden giriş yap!",
-            "source_url": "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 250.0,
-              "max_value": 300.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu"
-    ],
-    "external_id": "49",
-    "category": "activity",
-    "address": "Ömer Avni, Mahallesi, Meclis-i Mebusan Cd. No:34 Beyoğlu/İstanbul",
-    "venue": "Dentur Avrasya Kabataş İskelesi",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.035385,
-    "longitude": 28.994103,
-    "fetched_at": null
-  },
-  {
-    "title": "Park Of İstanbul",
-    "description": "İstanbul’un yanı başında Çekmeköy’de orman içerisinde 60 farklı türden 350 canlının yanı sıra bir birinden heyecanlı oyun parkurları ile Park Of İstanbul (POİ) siz adrenalin ve doğa tutkunlarını çağırıyor!",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/park-of-istanbul/park-of-istanbul-yeni.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Park of İstanbul",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "8",
-            "title": "Park Of İstanbul",
-            "description": "İstanbul’un yanı başında Çekmeköy’de orman içerisinde 60 farklı türden 350 canlının yanı sıra bir birinden heyecanlı oyun parkurları ile Park Of İstanbul (POİ) siz adrenalin ve doğa tutkunlarını çağırıyor!",
-            "source_url": "https://www.bilet.com/etkinlik/park-of-istanbul",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 450.0,
-              "max_value": 579.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/park-of-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/park-of-istanbul"
-    ],
-    "external_id": "8",
-    "category": "activity",
-    "address": "Çatalmeşe Mahallesi, 30 Ağustos Cd. Mesire Alanı No:3 Alemdağ – Çekmeköy / İstanbul",
-    "venue": "Park of İstanbul",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.051024,
-    "longitude": 29.248736,
-    "fetched_at": null
-  },
-  {
-    "title": "Olimpik Go Kart",
-    "description": "Türkiye'nin en uzun Gokart Pisti Olimpik Go Kart Biletleri Bilet.com'da!",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/olimpik-gokart/olimpic-gokart.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Olimpik Go Kart",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "22",
-            "title": "Olimpik Go Kart",
-            "description": "Türkiye'nin en uzun Gokart Pisti Olimpik Go Kart Biletleri Bilet.com'da!",
-            "source_url": "https://www.bilet.com/etkinlik/olimpik-gokart",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 699.0,
-              "max_value": 849.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/olimpik-gokart?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/olimpik-gokart"
-    ],
-    "external_id": "22",
-    "category": "activity",
-    "address": "Fevzi Çakmak Mah. Fatih Cad. Bağcılar Olimpik Spor Salonu No:50/A | -2.kat",
-    "venue": "Olimpik Go Kart",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.042139,
-    "longitude": 28.853779,
-    "fetched_at": null
-  },
-  {
-    "title": "Sandland Antalya Kum Heykel Müzesi",
-    "description": "Dünyanın ilk ve tek 12 ay ziyarete açık kum heykel sergisi olan Sandland'i Bilet.com ile keşfetmeye hazır mısın?\nDevasa boyutlarda yüzlerce kum heykele ev sahipliği yapan Sandland Antalya Kum Heykel Müzesi’nde hayranlık duyacağınız unutulmaz bir",
-    "type": "exhibition",
     "city_name": "Antalya",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/sandland-antalya-kum-heykel-muzesi/sandland-yeni.webp",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/olympos-teleferik/olympos-teleferik-yeni.webp",
     "occurrences": [
       {
         "start_at_utc": null,
@@ -146600,19 +146329,19 @@
         "local_time": null,
         "local_end_time": null,
         "timezone": "Europe/Istanbul",
-        "venue_name": "Sandland Kum Heykel Müzesi",
+        "venue_name": "Olympos Teleferik",
         "district": null,
         "sources": [
           {
             "provider": "bilet.com",
-            "external_id": "54",
-            "title": "Sandland Antalya Kum Heykel Müzesi",
-            "description": "Dünyanın ilk ve tek 12 ay ziyarete açık kum heykel sergisi olan Sandland'i Bilet.com ile keşfetmeye hazır mısın?\nDevasa boyutlarda yüzlerce kum heykele ev sahipliği yapan Sandland Antalya Kum Heykel Müzesi’nde hayranlık duyacağınız unutulmaz bir",
-            "source_url": "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi",
+            "external_id": "31",
+            "title": "Olympos Teleferik",
+            "description": "Dünyanın en uzun ikinci, Avrupa'nın ise en uzun Teleferiği olan Olympos Teleferik; Akdeniz'i ve 2365 Metre yüksekliğindeki Tahtalı Dağı'nın zirvesini birleştirmektedir.",
+            "source_url": "https://www.bilet.com/etkinlik/olympos-teleferik",
             "deep_link_url": null,
             "price": {
-              "min_value": 200.0,
-              "max_value": 400.0,
+              "min_value": 735.0,
+              "max_value": 1050.0,
               "text": null,
               "currency": "TRY",
               "is_free": false,
@@ -146629,7 +146358,7 @@
               }
             },
             "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "ticket_url": "https://www.bilet.com/etkinlik/olympos-teleferik?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
             "sales_start_at": null,
             "brand_name": "bilet.com",
             "is_official_seller": true
@@ -146651,19 +146380,19 @@
     ],
     "provider_label": "bilet.com",
     "source_urls": [
-      "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi"
+      "https://www.bilet.com/etkinlik/olympos-teleferik"
     ],
-    "external_id": "54",
-    "category": "exhibition",
-    "address": "Guzeloba Mahallesi Lara Caddesi Lara Birlik Halk Plajı, 07230 Muratpaşa/Antalya",
-    "venue": "Sandland Kum Heykel Müzesi",
+    "external_id": "31",
+    "category": "activity",
+    "address": "Tekirova Mahallesi Antalya Kumluca Anayolu Caddesi No:2 Kemer/Antalya",
+    "venue": "Olympos Teleferik",
     "link": null,
     "source_url": null,
     "ticket_info": null,
     "ticket_url": null,
     "thumbnail_url": null,
-    "latitude": 36.84874,
-    "longitude": 30.814385,
+    "latitude": 36.541174,
+    "longitude": 30.487749,
     "fetched_at": null
   },
   {
@@ -146743,6 +146472,85 @@
     "thumbnail_url": null,
     "latitude": 41.002518,
     "longitude": 29.070582,
+    "fetched_at": null
+  },
+  {
+    "title": "Funtastic Aquarium İzmir",
+    "description": "İzmir Westpark AVM içerisinde bulunan Funtastic Aquarium İzmir biletleri online özel fiyatlarla sadece bilet.com'da. Ege Bölgesi'nin ilk ve tek akvaryumunda eşsiz bir deneyime hazır mısınız?",
+    "type": "activity",
+    "city_name": "İzmir",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/funtastic-aquarium-izmir/funtastic-akvaryum-yeni.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Funtastic Aquarium İzmir",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "40",
+            "title": "Funtastic Aquarium İzmir",
+            "description": "İzmir Westpark AVM içerisinde bulunan Funtastic Aquarium İzmir biletleri online özel fiyatlarla sadece bilet.com'da. Ege Bölgesi'nin ilk ve tek akvaryumunda eşsiz bir deneyime hazır mısınız?",
+            "source_url": "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 568.65,
+              "max_value": 713.15,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/funtastic-aquarium-izmir"
+    ],
+    "external_id": "40",
+    "category": "activity",
+    "address": "R. Şevket İnce Mahallesi, 2148/9 Sokak, No.4 35540 Bayraklı, İzmir",
+    "venue": "Funtastic Aquarium İzmir",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 38.480752,
+    "longitude": 27.178618,
     "fetched_at": null
   },
   {
@@ -146983,85 +146791,6 @@
     "fetched_at": null
   },
   {
-    "title": "Yemekli 2 Ada Turu: İstanbul’un Adalarına Rüya Gibi Bir Yolculuk",
-    "description": "İstanbul Adalarına Unutulmaz Bir Geziye Hazır mısın? Biletler Bilet.com'da!",
-    "type": "activity",
-    "city_name": "Bilinmeyen Şehir",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk/yemekli-3-ada-turu-logo.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "1638",
-            "title": "Yemekli 2 Ada Turu: İstanbul’un Adalarına Rüya Gibi Bir Yolculuk",
-            "description": "İstanbul Adalarına Unutulmaz Bir Geziye Hazır mısın? Biletler Bilet.com'da!",
-            "source_url": "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 499.0,
-              "max_value": 499.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk"
-    ],
-    "external_id": "1638",
-    "category": "activity",
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
     "title": "Frankenstein Korku Evi",
     "description": "Türkiye'nin en büyük korku evi Frankenstein Korku Evi biletleri Bilet.com'da.",
     "type": "activity",
@@ -147141,11 +146870,11 @@
     "fetched_at": null
   },
   {
-    "title": "Türk Çini Resim Sanatı Atölyesi",
-    "description": "İstanbul Workshops Türk Çini Resim Sanatı Atölyesi\nİstanbul'un asırlık mimarisinden ilham alan, o nefes kesici Türk çini sanatının büyülü dünyasına dalmaya hazır mısınız?\nSizi sadece 3 saat sürecek, köklü bir geleneği keşfedeceğiniz bu eşsiz deneyime davet ediyoruz. Bu, sıradan bir el işi değil; İstanbul'un ruhunu ve tarihini yansıtan bir sanat formuna dokunma fırsatıdır.\nAlanında uzman, sanat tarihi bilgisine sahip eğitmenimiz eşliğinde, ister acemi ister deneyimli bir sanatçı olun, herkes bu sürece kolaylıkla adapte olabilir. Elinize otantik aletleri alacak, geleneksel teknikleri öğrenecek ve kendi çini şaheserinizi yaratacaksınız. İster klasik Türk motiflerini seçin, ister tamamen kişisel tasarımınızı yansıtın, bu eser tamamen size ait olacak.\nSanatınız dinlenirken, biz de sizi en iyi şekilde ağırlayacağız. Taze fırın ürünleri eşliğinde, demli bir Türk çayı veya köpüklü bir Türk kahvesi ikramımızdır. Bilgili ekibimizle sohbet ederek, sadece turist rehberlerinde bulamayacağınız, İstanbul'un saklı kalmış sırlarını ve gezi tüyolarını keşfetme şansını yakalayın. Misafirperverliğimizin tadını çıkarın!\nBu atölyeden ayrılırken elinizde basit bir hatıra değil, profesyonelce çerçevelenmiş, kendi ellerinizle yaptığınız benzersiz bir sanat eseri olacak. Bu, sadece bir anı değil; Türk sanatsal mirasına katıldığınızın, bu zengin kültürel dokuya kendi imzanızı attığınızın somut bir kanıtıdır. Sanat dolu bu yolculukta bize katılın ve unutulmaz bir hatıra ile evinize dönün.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71  rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nEl yapımı Kurabiyeler\nSınırsız çay,kahve ve su\nDoğrulanmış sertifika\nEve götürülecek hatıra\nÖne Çıkanlar:\nZamana uygun yöntemler kullanarak kişiselleştirilmiş bir döşeme oluşturun\nYetenekli bir Türk çini sanatı uzmanından öğrenin\nProfesyonel çerçeveli bir kiremit hatırasıyla ayrılın\nTürk tasarımının zengin mirasına dalın\nYerel misafirperverliği yaşayın ve İstanbul'un sı",
+    "title": "Dentur Avrasya Boğaz Turu",
+    "description": "Dentur Avrasya Klasik Boğaz Turları Bilet.com'da. Hizmet bedeli ödemeden online biletini güvenle al, QR kod ile gişede beklemeden giriş yap!",
     "type": "activity",
     "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/turk-cini-resim-sanati-atolyesi/cini-cover.webp",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/dentur-avrasya-bogaz-turu/dentur-logo-bogaz-turu.webp",
     "occurrences": [
       {
         "start_at_utc": null,
@@ -147153,19 +146882,19 @@
         "local_time": null,
         "local_end_time": null,
         "timezone": "Europe/Istanbul",
-        "venue_name": "İstanbul Workshops - Fabrikafa Make&Coffee",
+        "venue_name": "Dentur Avrasya Kabataş İskelesi",
         "district": null,
         "sources": [
           {
             "provider": "bilet.com",
-            "external_id": "2142",
-            "title": "Türk Çini Resim Sanatı Atölyesi",
-            "description": "İstanbul Workshops Türk Çini Resim Sanatı Atölyesi\nİstanbul'un asırlık mimarisinden ilham alan, o nefes kesici Türk çini sanatının büyülü dünyasına dalmaya hazır mısınız?\nSizi sadece 3 saat sürecek, köklü bir geleneği keşfedeceğiniz bu eşsiz deneyime davet ediyoruz. Bu, sıradan bir el işi değil; İstanbul'un ruhunu ve tarihini yansıtan bir sanat formuna dokunma fırsatıdır.\nAlanında uzman, sanat tarihi bilgisine sahip eğitmenimiz eşliğinde, ister acemi ister deneyimli bir sanatçı olun, herkes bu sürece kolaylıkla adapte olabilir. Elinize otantik aletleri alacak, geleneksel teknikleri öğrenecek ve kendi çini şaheserinizi yaratacaksınız. İster klasik Türk motiflerini seçin, ister tamamen kişisel tasarımınızı yansıtın, bu eser tamamen size ait olacak.\nSanatınız dinlenirken, biz de sizi en iyi şekilde ağırlayacağız. Taze fırın ürünleri eşliğinde, demli bir Türk çayı veya köpüklü bir Türk kahvesi ikramımızdır. Bilgili ekibimizle sohbet ederek, sadece turist rehberlerinde bulamayacağınız, İstanbul'un saklı kalmış sırlarını ve gezi tüyolarını keşfetme şansını yakalayın. Misafirperverliğimizin tadını çıkarın!\nBu atölyeden ayrılırken elinizde basit bir hatıra değil, profesyonelce çerçevelenmiş, kendi ellerinizle yaptığınız benzersiz bir sanat eseri olacak. Bu, sadece bir anı değil; Türk sanatsal mirasına katıldığınızın, bu zengin kültürel dokuya kendi imzanızı attığınızın somut bir kanıtıdır. Sanat dolu bu yolculukta bize katılın ve unutulmaz bir hatıra ile evinize dönün.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71  rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nEl yapımı Kurabiyeler\nSınırsız çay,kahve ve su\nDoğrulanmış sertifika\nEve götürülecek hatıra\nÖne Çıkanlar:\nZamana uygun yöntemler kullanarak kişiselleştirilmiş bir döşeme oluşturun\nYetenekli bir Türk çini sanatı uzmanından öğrenin\nProfesyonel çerçeveli bir kiremit hatırasıyla ayrılın\nTürk tasarımının zengin mirasına dalın\nYerel misafirperverliği yaşayın ve İstanbul'un sı",
-            "source_url": "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi",
+            "external_id": "49",
+            "title": "Dentur Avrasya Boğaz Turu",
+            "description": "Dentur Avrasya Klasik Boğaz Turları Bilet.com'da. Hizmet bedeli ödemeden online biletini güvenle al, QR kod ile gişede beklemeden giriş yap!",
+            "source_url": "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu",
             "deep_link_url": null,
             "price": {
-              "min_value": 1790.0,
-              "max_value": 1790.0,
+              "min_value": 250.0,
+              "max_value": 300.0,
               "text": null,
               "currency": "TRY",
               "is_free": false,
@@ -147182,7 +146911,7 @@
               }
             },
             "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "ticket_url": "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
             "sales_start_at": null,
             "brand_name": "bilet.com",
             "is_official_seller": true
@@ -147192,7 +146921,7 @@
     ],
     "attraction_id": null,
     "attraction_upcoming_count": null,
-    "performer_name": "Türk Çini Resim Sanatı",
+    "performer_name": null,
     "organizer_name": "bilet.com",
     "source": "bilet.com",
     "provider": "bilet.com",
@@ -147204,19 +146933,177 @@
     ],
     "provider_label": "bilet.com",
     "source_urls": [
-      "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi"
+      "https://www.bilet.com/etkinlik/dentur-avrasya-bogaz-turu"
     ],
-    "external_id": "2142",
+    "external_id": "49",
     "category": "activity",
-    "address": "Aziz Mahmut Hüdayi, Gülfem Sk. No:15, 34672 Üsküdar/İstanbul",
-    "venue": "İstanbul Workshops - Fabrikafa Make&Coffee",
+    "address": "Ömer Avni, Mahallesi, Meclis-i Mebusan Cd. No:34 Beyoğlu/İstanbul",
+    "venue": "Dentur Avrasya Kabataş İskelesi",
     "link": null,
     "source_url": null,
     "ticket_info": null,
     "ticket_url": null,
     "thumbnail_url": null,
-    "latitude": 41.023278,
-    "longitude": 29.014729,
+    "latitude": 41.035385,
+    "longitude": 28.994103,
+    "fetched_at": null
+  },
+  {
+    "title": "Sandland Antalya Kum Heykel Müzesi",
+    "description": "Dünyanın ilk ve tek 12 ay ziyarete açık kum heykel sergisi olan Sandland'i Bilet.com ile keşfetmeye hazır mısın?\nDevasa boyutlarda yüzlerce kum heykele ev sahipliği yapan Sandland Antalya Kum Heykel Müzesi’nde hayranlık duyacağınız unutulmaz bir",
+    "type": "exhibition",
+    "city_name": "Antalya",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/sandland-antalya-kum-heykel-muzesi/sandland-yeni.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Sandland Kum Heykel Müzesi",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "54",
+            "title": "Sandland Antalya Kum Heykel Müzesi",
+            "description": "Dünyanın ilk ve tek 12 ay ziyarete açık kum heykel sergisi olan Sandland'i Bilet.com ile keşfetmeye hazır mısın?\nDevasa boyutlarda yüzlerce kum heykele ev sahipliği yapan Sandland Antalya Kum Heykel Müzesi’nde hayranlık duyacağınız unutulmaz bir",
+            "source_url": "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 200.0,
+              "max_value": 400.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/sandland-antalya-kum-heykel-muzesi"
+    ],
+    "external_id": "54",
+    "category": "exhibition",
+    "address": "Guzeloba Mahallesi Lara Caddesi Lara Birlik Halk Plajı, 07230 Muratpaşa/Antalya",
+    "venue": "Sandland Kum Heykel Müzesi",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 36.84874,
+    "longitude": 30.814385,
+    "fetched_at": null
+  },
+  {
+    "title": "Yemekli 2 Ada Turu: İstanbul’un Adalarına Rüya Gibi Bir Yolculuk",
+    "description": "İstanbul Adalarına Unutulmaz Bir Geziye Hazır mısın? Biletler Bilet.com'da!",
+    "type": "activity",
+    "city_name": "Bilinmeyen Şehir",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk/yemekli-3-ada-turu-logo.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "1638",
+            "title": "Yemekli 2 Ada Turu: İstanbul’un Adalarına Rüya Gibi Bir Yolculuk",
+            "description": "İstanbul Adalarına Unutulmaz Bir Geziye Hazır mısın? Biletler Bilet.com'da!",
+            "source_url": "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 499.0,
+              "max_value": 499.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/yemekli-3-ada-turu-istanbul-un-adalarina-ruya-gibi-bir-yolculuk"
+    ],
+    "external_id": "1638",
+    "category": "activity",
+    "address": null,
+    "venue": null,
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": null,
+    "longitude": null,
     "fetched_at": null
   },
   {
@@ -147375,6 +147262,85 @@
     "thumbnail_url": null,
     "latitude": 40.865119,
     "longitude": 28.993758,
+    "fetched_at": null
+  },
+  {
+    "title": "Türk Çini Resim Sanatı Atölyesi",
+    "description": "İstanbul Workshops Türk Çini Resim Sanatı Atölyesi\nİstanbul'un asırlık mimarisinden ilham alan, o nefes kesici Türk çini sanatının büyülü dünyasına dalmaya hazır mısınız?\nSizi sadece 3 saat sürecek, köklü bir geleneği keşfedeceğiniz bu eşsiz deneyime davet ediyoruz. Bu, sıradan bir el işi değil; İstanbul'un ruhunu ve tarihini yansıtan bir sanat formuna dokunma fırsatıdır.\nAlanında uzman, sanat tarihi bilgisine sahip eğitmenimiz eşliğinde, ister acemi ister deneyimli bir sanatçı olun, herkes bu sürece kolaylıkla adapte olabilir. Elinize otantik aletleri alacak, geleneksel teknikleri öğrenecek ve kendi çini şaheserinizi yaratacaksınız. İster klasik Türk motiflerini seçin, ister tamamen kişisel tasarımınızı yansıtın, bu eser tamamen size ait olacak.\nSanatınız dinlenirken, biz de sizi en iyi şekilde ağırlayacağız. Taze fırın ürünleri eşliğinde, demli bir Türk çayı veya köpüklü bir Türk kahvesi ikramımızdır. Bilgili ekibimizle sohbet ederek, sadece turist rehberlerinde bulamayacağınız, İstanbul'un saklı kalmış sırlarını ve gezi tüyolarını keşfetme şansını yakalayın. Misafirperverliğimizin tadını çıkarın!\nBu atölyeden ayrılırken elinizde basit bir hatıra değil, profesyonelce çerçevelenmiş, kendi ellerinizle yaptığınız benzersiz bir sanat eseri olacak. Bu, sadece bir anı değil; Türk sanatsal mirasına katıldığınızın, bu zengin kültürel dokuya kendi imzanızı attığınızın somut bir kanıtıdır. Sanat dolu bu yolculukta bize katılın ve unutulmaz bir hatıra ile evinize dönün.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71  rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nEl yapımı Kurabiyeler\nSınırsız çay,kahve ve su\nDoğrulanmış sertifika\nEve götürülecek hatıra\nÖne Çıkanlar:\nZamana uygun yöntemler kullanarak kişiselleştirilmiş bir döşeme oluşturun\nYetenekli bir Türk çini sanatı uzmanından öğrenin\nProfesyonel çerçeveli bir kiremit hatırasıyla ayrılın\nTürk tasarımının zengin mirasına dalın\nYerel misafirperverliği yaşayın ve İstanbul'un sı",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/turk-cini-resim-sanati-atolyesi/cini-cover.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "İstanbul Workshops - Fabrikafa Make&Coffee",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2142",
+            "title": "Türk Çini Resim Sanatı Atölyesi",
+            "description": "İstanbul Workshops Türk Çini Resim Sanatı Atölyesi\nİstanbul'un asırlık mimarisinden ilham alan, o nefes kesici Türk çini sanatının büyülü dünyasına dalmaya hazır mısınız?\nSizi sadece 3 saat sürecek, köklü bir geleneği keşfedeceğiniz bu eşsiz deneyime davet ediyoruz. Bu, sıradan bir el işi değil; İstanbul'un ruhunu ve tarihini yansıtan bir sanat formuna dokunma fırsatıdır.\nAlanında uzman, sanat tarihi bilgisine sahip eğitmenimiz eşliğinde, ister acemi ister deneyimli bir sanatçı olun, herkes bu sürece kolaylıkla adapte olabilir. Elinize otantik aletleri alacak, geleneksel teknikleri öğrenecek ve kendi çini şaheserinizi yaratacaksınız. İster klasik Türk motiflerini seçin, ister tamamen kişisel tasarımınızı yansıtın, bu eser tamamen size ait olacak.\nSanatınız dinlenirken, biz de sizi en iyi şekilde ağırlayacağız. Taze fırın ürünleri eşliğinde, demli bir Türk çayı veya köpüklü bir Türk kahvesi ikramımızdır. Bilgili ekibimizle sohbet ederek, sadece turist rehberlerinde bulamayacağınız, İstanbul'un saklı kalmış sırlarını ve gezi tüyolarını keşfetme şansını yakalayın. Misafirperverliğimizin tadını çıkarın!\nBu atölyeden ayrılırken elinizde basit bir hatıra değil, profesyonelce çerçevelenmiş, kendi ellerinizle yaptığınız benzersiz bir sanat eseri olacak. Bu, sadece bir anı değil; Türk sanatsal mirasına katıldığınızın, bu zengin kültürel dokuya kendi imzanızı attığınızın somut bir kanıtıdır. Sanat dolu bu yolculukta bize katılın ve unutulmaz bir hatıra ile evinize dönün.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71  rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nEl yapımı Kurabiyeler\nSınırsız çay,kahve ve su\nDoğrulanmış sertifika\nEve götürülecek hatıra\nÖne Çıkanlar:\nZamana uygun yöntemler kullanarak kişiselleştirilmiş bir döşeme oluşturun\nYetenekli bir Türk çini sanatı uzmanından öğrenin\nProfesyonel çerçeveli bir kiremit hatırasıyla ayrılın\nTürk tasarımının zengin mirasına dalın\nYerel misafirperverliği yaşayın ve İstanbul'un sı",
+            "source_url": "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1790.0,
+              "max_value": 1790.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": "Türk Çini Resim Sanatı",
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/turk-cini-resim-sanati-atolyesi"
+    ],
+    "external_id": "2142",
+    "category": "activity",
+    "address": "Aziz Mahmut Hüdayi, Gülfem Sk. No:15, 34672 Üsküdar/İstanbul",
+    "venue": "İstanbul Workshops - Fabrikafa Make&Coffee",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.023278,
+    "longitude": 29.014729,
     "fetched_at": null
   },
   {
@@ -147773,85 +147739,6 @@
     "fetched_at": null
   },
   {
-    "title": "Ebru ile Bez Çanta Tasarım Atölyesi",
-    "description": "Suya Renk Verin: Geleneksel Ebru ve Bez Çanta Tasarım Atölyesi\nEbru'yu hep bilirsiniz ama hiç kendiniz denediniz mi? Suyun üzerine renk damlatmak, boya girdaplarının kendi desenini oluşturmasını izlemek ve sonra \"bunu ben mi yaptım?\" demek. Bu atölye tam olarak bu his için var.\n2 saat boyunca geleneksel Ebru sanatını baştan sona deneyimliyorsunuz. Gerçek ebru fırçaları, taraklar ve doğal pigmentlerle çalışarak kendi özgün deseninizi oluşturuyorsunuz. Önce kağıt üzerinde pratik, sonra asıl tasarımınızı bez çantanıza aktarıyorsunuz. Ortaya çıkan şey tamamen size özel, aynısını bir daha kimse yapamaz.\nDaha önce hiç fırça tutmamış olmanız hiç önemli değil. Misafirlerimizin büyük çoğunluğu bunu ilk kez deniyor. Ebru'nun güzel tarafı şu: suyun doğası işin yarısını sizin yerinize yapıyor, ilk denemenizde bile sizi şaşırtacak sonuçlar çıkıyor.\nÇantanızın yanı sıra 2 adet ebrulu kartpostal da tasarlıyorsunuz. Çantanız kururken taze demlenmiş Türk çayı, kahve ve ev yapımı kurabiyeler eşliğinde keyifli bir mola sizi bekliyor. Maksimum 10 kişilik küçük gruplarla çalışıyoruz; samimi, rahat ve kişisel ilginin olduğu bir deneyim.\nSonuçta elinizde rafta tozlanacak bir süs eşyası değil, günlük hayatta kullanacağınız ve insanların \"bunu nereden aldın?\" diye soracağı bir tasarım olacak.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71 rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nTüm malzemeler (doğal pigmentler, geleneksel ekipman)\nKendi tasarımınız bez çanta + 2 kartpostal\nSınırsız çay, kahve, su ve ev yapımı kurabiye\nÖne Çıkanlar:\nSuyun üzerine resim yapın, kendi Ebru deseninizi bez çantanıza basın\nHiçbir sanat deneyimi gerekmez, ilk defa yapanlar bile harika sonuç alır\nGeleneksel araçlar ve doğal malzemelerle otantik bir deneyim\nMaks 10 kişilik küçük grup, kişisel ilgi garantisi\nKullanacağınız, taşıyacağınız, arkadaşlarınıza gösterebileceğiniz bir hatırayla ayrılın\nKurallar:\nEtkinlik 2 saat sürmektedir.\nEtkinlik başlangıcından 15 dakik",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/ebru-ile-bez-canta-tasarim-atolyesi/ebru-bez-canta-cover.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "İstanbul Workshops - Fabrikafa Make&Coffee",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2244",
-            "title": "Ebru ile Bez Çanta Tasarım Atölyesi",
-            "description": "Suya Renk Verin: Geleneksel Ebru ve Bez Çanta Tasarım Atölyesi\nEbru'yu hep bilirsiniz ama hiç kendiniz denediniz mi? Suyun üzerine renk damlatmak, boya girdaplarının kendi desenini oluşturmasını izlemek ve sonra \"bunu ben mi yaptım?\" demek. Bu atölye tam olarak bu his için var.\n2 saat boyunca geleneksel Ebru sanatını baştan sona deneyimliyorsunuz. Gerçek ebru fırçaları, taraklar ve doğal pigmentlerle çalışarak kendi özgün deseninizi oluşturuyorsunuz. Önce kağıt üzerinde pratik, sonra asıl tasarımınızı bez çantanıza aktarıyorsunuz. Ortaya çıkan şey tamamen size özel, aynısını bir daha kimse yapamaz.\nDaha önce hiç fırça tutmamış olmanız hiç önemli değil. Misafirlerimizin büyük çoğunluğu bunu ilk kez deniyor. Ebru'nun güzel tarafı şu: suyun doğası işin yarısını sizin yerinize yapıyor, ilk denemenizde bile sizi şaşırtacak sonuçlar çıkıyor.\nÇantanızın yanı sıra 2 adet ebrulu kartpostal da tasarlıyorsunuz. Çantanız kururken taze demlenmiş Türk çayı, kahve ve ev yapımı kurabiyeler eşliğinde keyifli bir mola sizi bekliyor. Maksimum 10 kişilik küçük gruplarla çalışıyoruz; samimi, rahat ve kişisel ilginin olduğu bir deneyim.\nSonuçta elinizde rafta tozlanacak bir süs eşyası değil, günlük hayatta kullanacağınız ve insanların \"bunu nereden aldın?\" diye soracağı bir tasarım olacak.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71 rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nTüm malzemeler (doğal pigmentler, geleneksel ekipman)\nKendi tasarımınız bez çanta + 2 kartpostal\nSınırsız çay, kahve, su ve ev yapımı kurabiye\nÖne Çıkanlar:\nSuyun üzerine resim yapın, kendi Ebru deseninizi bez çantanıza basın\nHiçbir sanat deneyimi gerekmez, ilk defa yapanlar bile harika sonuç alır\nGeleneksel araçlar ve doğal malzemelerle otantik bir deneyim\nMaks 10 kişilik küçük grup, kişisel ilgi garantisi\nKullanacağınız, taşıyacağınız, arkadaşlarınıza gösterebileceğiniz bir hatırayla ayrılın\nKurallar:\nEtkinlik 2 saat sürmektedir.\nEtkinlik başlangıcından 15 dakik",
-            "source_url": "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 1750.0,
-              "max_value": 1750.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": "Ebru ile Bez Çanta Tasarım",
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi"
-    ],
-    "external_id": "2244",
-    "category": "activity",
-    "address": "Aziz Mahmut Hüdayi, Gülfem Sk. No:15, 34672 Üsküdar/İstanbul",
-    "venue": "İstanbul Workshops - Fabrikafa Make&Coffee",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.023278,
-    "longitude": 29.014729,
-    "fetched_at": null
-  },
-  {
     "title": "Vitray Atölyesi",
     "description": "Vitray sanatının zamansız güzelliği ve yaratıcı ışık oyunları ile tanışmaya hazır mısınız?\nBu eşsiz yolculukta, Avrupa ve Afrika'dan Türkiye topraklarına uzanan köklü bir sanatın tarihini ve inceliklerini keşfedeceksiniz. Kendi ellerinizle bir şaheser yaratırken, her bir cam parçasının anlattığı o derin hikâyeye ortak olacaksınız. Sanatın bu büyüleyici formu, şimdi Türk kültürü ve estetiğiyle buluşuyor.\nSizi, zengin Türk gelenekleriyle harmanlanmış vitray tekniklerine derinlemesine bir dalış yapmaya davet ediyoruz. Yerel ustalarımızın rehberliğinde, yalnızca cam boyama becerilerinizi değil, aynı zamanda hayalinizdeki renk paletini cama nasıl aktaracağınızı öğreneceksiniz. Pratik uygulamalı seanslarla yeteneklerinizi zirveye taşırken, bu kadim zanaatın inceliklerini uzmanından öğrenmenin keyfini yaşayacaksınız.\nAtölyemizde sadece bir eğitim almıyorsunuz, aynı zamanda keyifli bir kültürel deneyime ortak oluyorsunuz. Molalarınızda sınırsız Türk çayı, kahvesi ve özel yapım kurabiyelerimiz eşliğinde, İstanbul'un sanatı, kültürü ve saklı kalmış güzellikleri üzerine samimi sohbetlere katılın. Bu dostane ortamda hem yeni dostluklar kuracak hem de eğitiminizi zenginleştireceksiniz. Ayrıca, evinize götüreceğiniz eserinizin uzun ömürlü olması için gereken bakım bilgilerini de alacaksınız.\nBu unutulmaz deneyimden ayrılırken, sadece kendi el emeğiniz olan muhteşem bir sanat eseriyle kalmayacak, aynı zamanda vitray sanatına dair yolculuğunuzun canlı bir hatırasını da yanınızda götüreceksiniz. Atölye sonunda alacağınız onaylı sertifika ve eserinizin koruyucu ambalajı ile bu benzersiz anıyı güvenle taşıyın. Kendi ışığınızı yansıtacağınız bu sanatsal maceraya hemen katılın!\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71 rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nEl yapımı Kurabiyeler\nSınırsız çay,kahve ve su\nDoğrulanmış sertifika\nEve götürülecek hatıra\nÖne Çıkanlar:\nUygulamalı bir atölye çalışması sırasında güzel vitray boyama sanat",
     "type": "activity",
@@ -147918,6 +147805,85 @@
       "https://www.bilet.com/etkinlik/vitray-atolyesi"
     ],
     "external_id": "2151",
+    "category": "activity",
+    "address": "Aziz Mahmut Hüdayi, Gülfem Sk. No:15, 34672 Üsküdar/İstanbul",
+    "venue": "İstanbul Workshops - Fabrikafa Make&Coffee",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.023278,
+    "longitude": 29.014729,
+    "fetched_at": null
+  },
+  {
+    "title": "Ebru ile Bez Çanta Tasarım Atölyesi",
+    "description": "Suya Renk Verin: Geleneksel Ebru ve Bez Çanta Tasarım Atölyesi\nEbru'yu hep bilirsiniz ama hiç kendiniz denediniz mi? Suyun üzerine renk damlatmak, boya girdaplarının kendi desenini oluşturmasını izlemek ve sonra \"bunu ben mi yaptım?\" demek. Bu atölye tam olarak bu his için var.\n2 saat boyunca geleneksel Ebru sanatını baştan sona deneyimliyorsunuz. Gerçek ebru fırçaları, taraklar ve doğal pigmentlerle çalışarak kendi özgün deseninizi oluşturuyorsunuz. Önce kağıt üzerinde pratik, sonra asıl tasarımınızı bez çantanıza aktarıyorsunuz. Ortaya çıkan şey tamamen size özel, aynısını bir daha kimse yapamaz.\nDaha önce hiç fırça tutmamış olmanız hiç önemli değil. Misafirlerimizin büyük çoğunluğu bunu ilk kez deniyor. Ebru'nun güzel tarafı şu: suyun doğası işin yarısını sizin yerinize yapıyor, ilk denemenizde bile sizi şaşırtacak sonuçlar çıkıyor.\nÇantanızın yanı sıra 2 adet ebrulu kartpostal da tasarlıyorsunuz. Çantanız kururken taze demlenmiş Türk çayı, kahve ve ev yapımı kurabiyeler eşliğinde keyifli bir mola sizi bekliyor. Maksimum 10 kişilik küçük gruplarla çalışıyoruz; samimi, rahat ve kişisel ilginin olduğu bir deneyim.\nSonuçta elinizde rafta tozlanacak bir süs eşyası değil, günlük hayatta kullanacağınız ve insanların \"bunu nereden aldın?\" diye soracağı bir tasarım olacak.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71 rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nTüm malzemeler (doğal pigmentler, geleneksel ekipman)\nKendi tasarımınız bez çanta + 2 kartpostal\nSınırsız çay, kahve, su ve ev yapımı kurabiye\nÖne Çıkanlar:\nSuyun üzerine resim yapın, kendi Ebru deseninizi bez çantanıza basın\nHiçbir sanat deneyimi gerekmez, ilk defa yapanlar bile harika sonuç alır\nGeleneksel araçlar ve doğal malzemelerle otantik bir deneyim\nMaks 10 kişilik küçük grup, kişisel ilgi garantisi\nKullanacağınız, taşıyacağınız, arkadaşlarınıza gösterebileceğiniz bir hatırayla ayrılın\nKurallar:\nEtkinlik 2 saat sürmektedir.\nEtkinlik başlangıcından 15 dakik",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/ebru-ile-bez-canta-tasarim-atolyesi/ebru-bez-canta-cover.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "İstanbul Workshops - Fabrikafa Make&Coffee",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2244",
+            "title": "Ebru ile Bez Çanta Tasarım Atölyesi",
+            "description": "Suya Renk Verin: Geleneksel Ebru ve Bez Çanta Tasarım Atölyesi\nEbru'yu hep bilirsiniz ama hiç kendiniz denediniz mi? Suyun üzerine renk damlatmak, boya girdaplarının kendi desenini oluşturmasını izlemek ve sonra \"bunu ben mi yaptım?\" demek. Bu atölye tam olarak bu his için var.\n2 saat boyunca geleneksel Ebru sanatını baştan sona deneyimliyorsunuz. Gerçek ebru fırçaları, taraklar ve doğal pigmentlerle çalışarak kendi özgün deseninizi oluşturuyorsunuz. Önce kağıt üzerinde pratik, sonra asıl tasarımınızı bez çantanıza aktarıyorsunuz. Ortaya çıkan şey tamamen size özel, aynısını bir daha kimse yapamaz.\nDaha önce hiç fırça tutmamış olmanız hiç önemli değil. Misafirlerimizin büyük çoğunluğu bunu ilk kez deniyor. Ebru'nun güzel tarafı şu: suyun doğası işin yarısını sizin yerinize yapıyor, ilk denemenizde bile sizi şaşırtacak sonuçlar çıkıyor.\nÇantanızın yanı sıra 2 adet ebrulu kartpostal da tasarlıyorsunuz. Çantanız kururken taze demlenmiş Türk çayı, kahve ve ev yapımı kurabiyeler eşliğinde keyifli bir mola sizi bekliyor. Maksimum 10 kişilik küçük gruplarla çalışıyoruz; samimi, rahat ve kişisel ilginin olduğu bir deneyim.\nSonuçta elinizde rafta tozlanacak bir süs eşyası değil, günlük hayatta kullanacağınız ve insanların \"bunu nereden aldın?\" diye soracağı bir tasarım olacak.\nUYARI: Bu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 533 167 62 71 rezervasyon hattından rezervasyon yapılmalıdır!\nNeleri İçeriyor:\nTüm malzemeler (doğal pigmentler, geleneksel ekipman)\nKendi tasarımınız bez çanta + 2 kartpostal\nSınırsız çay, kahve, su ve ev yapımı kurabiye\nÖne Çıkanlar:\nSuyun üzerine resim yapın, kendi Ebru deseninizi bez çantanıza basın\nHiçbir sanat deneyimi gerekmez, ilk defa yapanlar bile harika sonuç alır\nGeleneksel araçlar ve doğal malzemelerle otantik bir deneyim\nMaks 10 kişilik küçük grup, kişisel ilgi garantisi\nKullanacağınız, taşıyacağınız, arkadaşlarınıza gösterebileceğiniz bir hatırayla ayrılın\nKurallar:\nEtkinlik 2 saat sürmektedir.\nEtkinlik başlangıcından 15 dakik",
+            "source_url": "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1750.0,
+              "max_value": 1750.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": "Ebru ile Bez Çanta Tasarım",
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/ebru-ile-bez-canta-tasarim-atolyesi"
+    ],
+    "external_id": "2244",
     "category": "activity",
     "address": "Aziz Mahmut Hüdayi, Gülfem Sk. No:15, 34672 Üsküdar/İstanbul",
     "venue": "İstanbul Workshops - Fabrikafa Make&Coffee",
@@ -148168,85 +148134,6 @@
     "fetched_at": null
   },
   {
-    "title": "Conia Lazer Tag Çekmeköy",
-    "description": "Laser Tag İstanbul\nİstanbul Anadolu Yakasında, son model lazer silahlarıyla efsane bir laser tag deneyimine hazır mısınız?\nGörünümü gerçeği ile birebir olan lazer silahları ile hizmet veren Conia Lazer Tag, modern ve eğlenceli bir lazer silahlı eğlence merkezi olarak öne çıkmaktadır.\nConia Lazer, ziyaretçilerine interaktif ve heyecan dolu bir deneyim sunmak için son teknoloji lazer silahlar ve oyun alanlarıyla hizmet sunmaktadır. Her yaş grubundan katılımcıların ilgisini çeken bu merkez, aileler, arkadaş grupları ve şirket etkinlikleri için mükemmel bir eğlence mekanıdır.\nConia Lazer Tag, parkur alanında geniş ve çeşitli oyun seçenekleriyle her zevke uygun bir deneyim parkurundan oluşmaktadır. Farklı temalarda tasarlanmış oyun sahalarında strateji ve rekabet dolu mücadeleler yaşayabilirsiniz.\nTesiste, katılımcıların güvenliğini sağlamak için gerekli tüm önlemler alınmakta ve deneyimli personeller tarafından rutin kontroller günlük olarak yapılmaktadır. Ziyaretçiler, modern teknolojiyle donatılmış lazer silahlarıyla eğlenceli ve güvenli bir ortamda keyifli vakit geçirebilirler.\nSınırsırz Mermiyle 45 Dakika Oyun Süresi Bilet.com'a Özel Kişi Başı 650 TL Yerine 600 TL\nEtkinlik Detayları ve Kurallar\nOrman içerisinde bulunan oyun sahasında Min. 8 Kişi ve Max. 14 Kişi oynayabilir.\nTürkiye'de de tek olan, gerçeği ile bire bir aynı lasertag silahları ile hizmet verilmektedir.\nWi-fi üzerinden haberleşme sağlayan sistemle kesintisiz, algılama hassasiyeti yüksek silahlar ile 7 farklı oyun senaryosu oynanabilmektedir.\n7 farklı silah çeşidi sunulmaktadır.\nOyunculara oyun içi haberleşmeleri için Telsiz ve Taktik Hücum Yeleği verilmektedir.\nMin 14 yaş sınırı vardır.\nOyun Süresi 45 dakikadır.\nOyun alanı Sabah 08.00 - Gece 12.00 saatleri arasında kullanıma açıktır.\nSaat rezervasyonu için Bilet.com'dan biletinizi aldıktan sonra  0546 253 99 42 numaralı hattan rezervasyon yaptırabilirsiniz.\nAlınan Biletlerde İptal veya İade Yapılamaz.",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/conia-lazer-tag-cekmekoy/conia-laser-tag-logo.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Conia Game Center",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2337",
-            "title": "Conia Lazer Tag Çekmeköy",
-            "description": "Laser Tag İstanbul\nİstanbul Anadolu Yakasında, son model lazer silahlarıyla efsane bir laser tag deneyimine hazır mısınız?\nGörünümü gerçeği ile birebir olan lazer silahları ile hizmet veren Conia Lazer Tag, modern ve eğlenceli bir lazer silahlı eğlence merkezi olarak öne çıkmaktadır.\nConia Lazer, ziyaretçilerine interaktif ve heyecan dolu bir deneyim sunmak için son teknoloji lazer silahlar ve oyun alanlarıyla hizmet sunmaktadır. Her yaş grubundan katılımcıların ilgisini çeken bu merkez, aileler, arkadaş grupları ve şirket etkinlikleri için mükemmel bir eğlence mekanıdır.\nConia Lazer Tag, parkur alanında geniş ve çeşitli oyun seçenekleriyle her zevke uygun bir deneyim parkurundan oluşmaktadır. Farklı temalarda tasarlanmış oyun sahalarında strateji ve rekabet dolu mücadeleler yaşayabilirsiniz.\nTesiste, katılımcıların güvenliğini sağlamak için gerekli tüm önlemler alınmakta ve deneyimli personeller tarafından rutin kontroller günlük olarak yapılmaktadır. Ziyaretçiler, modern teknolojiyle donatılmış lazer silahlarıyla eğlenceli ve güvenli bir ortamda keyifli vakit geçirebilirler.\nSınırsırz Mermiyle 45 Dakika Oyun Süresi Bilet.com'a Özel Kişi Başı 650 TL Yerine 600 TL\nEtkinlik Detayları ve Kurallar\nOrman içerisinde bulunan oyun sahasında Min. 8 Kişi ve Max. 14 Kişi oynayabilir.\nTürkiye'de de tek olan, gerçeği ile bire bir aynı lasertag silahları ile hizmet verilmektedir.\nWi-fi üzerinden haberleşme sağlayan sistemle kesintisiz, algılama hassasiyeti yüksek silahlar ile 7 farklı oyun senaryosu oynanabilmektedir.\n7 farklı silah çeşidi sunulmaktadır.\nOyunculara oyun içi haberleşmeleri için Telsiz ve Taktik Hücum Yeleği verilmektedir.\nMin 14 yaş sınırı vardır.\nOyun Süresi 45 dakikadır.\nOyun alanı Sabah 08.00 - Gece 12.00 saatleri arasında kullanıma açıktır.\nSaat rezervasyonu için Bilet.com'dan biletinizi aldıktan sonra  0546 253 99 42 numaralı hattan rezervasyon yaptırabilirsiniz.\nAlınan Biletlerde İptal veya İade Yapılamaz.",
-            "source_url": "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 600.0,
-              "max_value": 600.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy"
-    ],
-    "external_id": "2337",
-    "category": "activity",
-    "address": "Nişantepe, Saray Caddesi. No: 321 (Nişantepe Orman Parkı) Çekmeköy / İstanbul",
-    "venue": "Conia Game Center",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.044844,
-    "longitude": 29.270285,
-    "fetched_at": null
-  },
-  {
     "title": "Conia Macera Parkı Çekmeköy",
     "description": "Conia Macera Parkı İstanbul\nAVANTAJLI MACERA PAKETİ\nMacera Paketi, tüm macera parkı istasyonları için 1'er defa kullanım hakkı sağlar. Kişi başı ücreti 1.000 TL'dir.\n*Macera Parkı Sabah 10.00 - Akşam 19.30 saatleri arasında hizmet vermektedir. Parkın bölümlerini bu sayfanın alt bölümünde inceleyebilirsiniz.\nEtkinlik Detayları ve Kurallar\nMacera Parkı Sabah 10.00 - Akşam 19.30 saatleri arasında hizmet vermektedir.\nEtkinlik katılım için Min. 30 kg ve Max. 110 kg sınırı vardır.\n0546 253 99 42 numaralı hattan arayarak yoğunluk durumu ve park üniteleri hakkında detaylı bilgi alınabilir.\nAvantajlı Macera Paketi Bilet.com'a özel fırsattır. İp Parkuru, Zipcoaster, Ziptour ve Dev Salıncak bölümlerinde 1'er defa kullanım hakkı sağlar.\nSatın alınan biletler 1 kişiliktir.\nSatın Alınan Biletlerde İptal veya İade Yapılamaz.\nBiletler satın alındıktan sonra 2 ay boyunca geçerlidir.\nConia Macera Parkı Bölümleri\nİp Parkuru\nİp parkuru 4 yoldan oluşup Zor, Orta, Kolay ve Yüksek kısım olarak ayrılmaktadır ve toplam 66 İstasyondan oluşmaktadır. Parkın muhteşem doğal alanları içinde yer alan ip parkuru, ziyaetçilere zorlu engellerden geçme ve yüksekten ip üzerinde ilerleme fırsatı vererek adrenalin dolu bir macera sunmaktadır.\nConia Macera Parkı'nın ip parkuru hizmeti, farklı zorluk seviyelerinde parkurlar sunar. Bu sayede, hem yeni başlayanlar hem de deneyimli macera severler için uygun bir aktivitedir. Ziyaretçiler, parkın profesyonel eğitmenleri eşliğinde güvenli bir şekilde parkuru tamamlarken, aynı zamanda eğlenceli ve heyecan dolu bir deneyim yaşarlar.\nZiyaretçilerin güvenliğini sağlamak için güvenlik standartlarını en yüksek seviyede tutulmaktadır. İp parkuru alanı, sürekli olarak gözetim altında bulunan deneyimli personeller tarafından yönetilmektedir.\nZipcoaster\nZipcoaster parkuru 250 Metre uzunluğu ile ziyaretçilere unutulmaz bir deneyim sunuyor.\nGeleneksel zip-line deneyimine heyecan verici bir dönüş getiriyor, ziyaretçileri parkın üzerindeki manzara eşliğinde hızla ilerleyen b",
     "type": "activity",
@@ -148313,6 +148200,85 @@
       "https://www.bilet.com/etkinlik/conia-macera-parki-cekmekoy"
     ],
     "external_id": "2338",
+    "category": "activity",
+    "address": "Nişantepe, Saray Caddesi. No: 321 (Nişantepe Orman Parkı) Çekmeköy / İstanbul",
+    "venue": "Conia Game Center",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.044844,
+    "longitude": 29.270285,
+    "fetched_at": null
+  },
+  {
+    "title": "Conia Lazer Tag Çekmeköy",
+    "description": "Laser Tag İstanbul\nİstanbul Anadolu Yakasında, son model lazer silahlarıyla efsane bir laser tag deneyimine hazır mısınız?\nGörünümü gerçeği ile birebir olan lazer silahları ile hizmet veren Conia Lazer Tag, modern ve eğlenceli bir lazer silahlı eğlence merkezi olarak öne çıkmaktadır.\nConia Lazer, ziyaretçilerine interaktif ve heyecan dolu bir deneyim sunmak için son teknoloji lazer silahlar ve oyun alanlarıyla hizmet sunmaktadır. Her yaş grubundan katılımcıların ilgisini çeken bu merkez, aileler, arkadaş grupları ve şirket etkinlikleri için mükemmel bir eğlence mekanıdır.\nConia Lazer Tag, parkur alanında geniş ve çeşitli oyun seçenekleriyle her zevke uygun bir deneyim parkurundan oluşmaktadır. Farklı temalarda tasarlanmış oyun sahalarında strateji ve rekabet dolu mücadeleler yaşayabilirsiniz.\nTesiste, katılımcıların güvenliğini sağlamak için gerekli tüm önlemler alınmakta ve deneyimli personeller tarafından rutin kontroller günlük olarak yapılmaktadır. Ziyaretçiler, modern teknolojiyle donatılmış lazer silahlarıyla eğlenceli ve güvenli bir ortamda keyifli vakit geçirebilirler.\nSınırsırz Mermiyle 45 Dakika Oyun Süresi Bilet.com'a Özel Kişi Başı 650 TL Yerine 600 TL\nEtkinlik Detayları ve Kurallar\nOrman içerisinde bulunan oyun sahasında Min. 8 Kişi ve Max. 14 Kişi oynayabilir.\nTürkiye'de de tek olan, gerçeği ile bire bir aynı lasertag silahları ile hizmet verilmektedir.\nWi-fi üzerinden haberleşme sağlayan sistemle kesintisiz, algılama hassasiyeti yüksek silahlar ile 7 farklı oyun senaryosu oynanabilmektedir.\n7 farklı silah çeşidi sunulmaktadır.\nOyunculara oyun içi haberleşmeleri için Telsiz ve Taktik Hücum Yeleği verilmektedir.\nMin 14 yaş sınırı vardır.\nOyun Süresi 45 dakikadır.\nOyun alanı Sabah 08.00 - Gece 12.00 saatleri arasında kullanıma açıktır.\nSaat rezervasyonu için Bilet.com'dan biletinizi aldıktan sonra  0546 253 99 42 numaralı hattan rezervasyon yaptırabilirsiniz.\nAlınan Biletlerde İptal veya İade Yapılamaz.",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/conia-lazer-tag-cekmekoy/conia-laser-tag-logo.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Conia Game Center",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2337",
+            "title": "Conia Lazer Tag Çekmeköy",
+            "description": "Laser Tag İstanbul\nİstanbul Anadolu Yakasında, son model lazer silahlarıyla efsane bir laser tag deneyimine hazır mısınız?\nGörünümü gerçeği ile birebir olan lazer silahları ile hizmet veren Conia Lazer Tag, modern ve eğlenceli bir lazer silahlı eğlence merkezi olarak öne çıkmaktadır.\nConia Lazer, ziyaretçilerine interaktif ve heyecan dolu bir deneyim sunmak için son teknoloji lazer silahlar ve oyun alanlarıyla hizmet sunmaktadır. Her yaş grubundan katılımcıların ilgisini çeken bu merkez, aileler, arkadaş grupları ve şirket etkinlikleri için mükemmel bir eğlence mekanıdır.\nConia Lazer Tag, parkur alanında geniş ve çeşitli oyun seçenekleriyle her zevke uygun bir deneyim parkurundan oluşmaktadır. Farklı temalarda tasarlanmış oyun sahalarında strateji ve rekabet dolu mücadeleler yaşayabilirsiniz.\nTesiste, katılımcıların güvenliğini sağlamak için gerekli tüm önlemler alınmakta ve deneyimli personeller tarafından rutin kontroller günlük olarak yapılmaktadır. Ziyaretçiler, modern teknolojiyle donatılmış lazer silahlarıyla eğlenceli ve güvenli bir ortamda keyifli vakit geçirebilirler.\nSınırsırz Mermiyle 45 Dakika Oyun Süresi Bilet.com'a Özel Kişi Başı 650 TL Yerine 600 TL\nEtkinlik Detayları ve Kurallar\nOrman içerisinde bulunan oyun sahasında Min. 8 Kişi ve Max. 14 Kişi oynayabilir.\nTürkiye'de de tek olan, gerçeği ile bire bir aynı lasertag silahları ile hizmet verilmektedir.\nWi-fi üzerinden haberleşme sağlayan sistemle kesintisiz, algılama hassasiyeti yüksek silahlar ile 7 farklı oyun senaryosu oynanabilmektedir.\n7 farklı silah çeşidi sunulmaktadır.\nOyunculara oyun içi haberleşmeleri için Telsiz ve Taktik Hücum Yeleği verilmektedir.\nMin 14 yaş sınırı vardır.\nOyun Süresi 45 dakikadır.\nOyun alanı Sabah 08.00 - Gece 12.00 saatleri arasında kullanıma açıktır.\nSaat rezervasyonu için Bilet.com'dan biletinizi aldıktan sonra  0546 253 99 42 numaralı hattan rezervasyon yaptırabilirsiniz.\nAlınan Biletlerde İptal veya İade Yapılamaz.",
+            "source_url": "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 600.0,
+              "max_value": 600.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/conia-lazer-tag-cekmekoy"
+    ],
+    "external_id": "2337",
     "category": "activity",
     "address": "Nişantepe, Saray Caddesi. No: 321 (Nişantepe Orman Parkı) Çekmeköy / İstanbul",
     "venue": "Conia Game Center",
@@ -148958,6 +148924,85 @@
     "fetched_at": null
   },
   {
+    "title": "Mozaik Lamba Atölyesi - Highlights in Cappadocia",
+    "description": "Mozaik Lamba Atölyesi\nTürk kültürünün en ikonik el sanatlarından biri olan mozaik lamba yapımını uygulamalı ve keyifli bir atölye deneyimiyle keşfedin. Renkli mozaik camlar kullanarak kendi deseninizi oluşturacak, adım adım lambanızı tasarlayıp tamamlayacaksınız. Atölye sonunda el emeğinizle hazırladığınız mozaik lambayı hatıra olarak yanınızda götürürsünüz. Kültürel, yaratıcı ve kalıcı bir deneyim sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nMozaik cam parçalarıyla kişisel desen tasarlama\nLamba yüzeyini adım adım mozaik camlarla kaplama\nGeleneksel el sanatını uygulamalı deneyimleme\nAtölye sonunda yapılan mozaik lambanın teslimi\nKimler Katılabilir?\nYerli-yabancı bireysel katılımcılar, çiftler, arkadaş grupları, aileler...\nÖnemli Bilgiler\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77 whatsapp numarasından mesaj yoluyla yer ayırtılmalıdır.\nAtölyede kullanılan tüm malzemeler tarafımızca sağlanır.\nAtölye sonunda yapılan mozaik lamba katılımcıya aittir.\nEkstra Seçenekler (Opsiyonel)\nFarklı lamba modeli ve boyut seçenekleri mevcuttur.\nTalep halinde ek ücret ile model yükseltme (upgrade) yapılabilir.\nPaketleme & Taşıma\nAtölyede yapılan mozaik lambalar modüler yapıdadır.\nGüvenli taşıma için koruyucu ambalaj ile sarılır.\nKraft torba içinde teslim edilir. Bu sayede seyahat sırasında kolaylıkla taşınabilir.\nEtkinlik Seansları Hakkında\nEtkinlik Günleri\nHAFTANIN HER GÜNÜ Atölyeler yapılmaktadır.\nEtkinlik Saatleri\n11:00 / 13:00 / 15:00 / 17:00 / 19:00 saatlerinde atölyeler gerçekleştirilmektedir.\nFarklı saat seçenekleri için bilgi@bilet.com'a mail yoluyla başvuru yapabilirsiniz.\nEtkinlik Süresi: 2 Saat\nEtkinlik Mekanı\nHighlights in Cappadocia Workshops – NEVŞEHİR\nGaferli Mahallesi, Müze Cd. No:24, 50180 Göreme/Nevşehir Merkez/Nevşehir\nEtkinlik Yaş Sınırı: 5 Yaş ve Üzeri\nEtkinlik Yerleşimi ve Kapasite\nDÜZEN YOK (Numarasız Oturmalı) – Maksimum 50 kişi\nEtkinlik Kuralları\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77  whatsapp numarasından m",
+    "type": "activity",
+    "city_name": "Nevşehir",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/mozaik-lamba-atolyesi-highlights-in-cappadocia/highlisghts-mozaik-logo-main.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Highlights in Cappadocia Workshops",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2430",
+            "title": "Mozaik Lamba Atölyesi - Highlights in Cappadocia",
+            "description": "Mozaik Lamba Atölyesi\nTürk kültürünün en ikonik el sanatlarından biri olan mozaik lamba yapımını uygulamalı ve keyifli bir atölye deneyimiyle keşfedin. Renkli mozaik camlar kullanarak kendi deseninizi oluşturacak, adım adım lambanızı tasarlayıp tamamlayacaksınız. Atölye sonunda el emeğinizle hazırladığınız mozaik lambayı hatıra olarak yanınızda götürürsünüz. Kültürel, yaratıcı ve kalıcı bir deneyim sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nMozaik cam parçalarıyla kişisel desen tasarlama\nLamba yüzeyini adım adım mozaik camlarla kaplama\nGeleneksel el sanatını uygulamalı deneyimleme\nAtölye sonunda yapılan mozaik lambanın teslimi\nKimler Katılabilir?\nYerli-yabancı bireysel katılımcılar, çiftler, arkadaş grupları, aileler...\nÖnemli Bilgiler\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77 whatsapp numarasından mesaj yoluyla yer ayırtılmalıdır.\nAtölyede kullanılan tüm malzemeler tarafımızca sağlanır.\nAtölye sonunda yapılan mozaik lamba katılımcıya aittir.\nEkstra Seçenekler (Opsiyonel)\nFarklı lamba modeli ve boyut seçenekleri mevcuttur.\nTalep halinde ek ücret ile model yükseltme (upgrade) yapılabilir.\nPaketleme & Taşıma\nAtölyede yapılan mozaik lambalar modüler yapıdadır.\nGüvenli taşıma için koruyucu ambalaj ile sarılır.\nKraft torba içinde teslim edilir. Bu sayede seyahat sırasında kolaylıkla taşınabilir.\nEtkinlik Seansları Hakkında\nEtkinlik Günleri\nHAFTANIN HER GÜNÜ Atölyeler yapılmaktadır.\nEtkinlik Saatleri\n11:00 / 13:00 / 15:00 / 17:00 / 19:00 saatlerinde atölyeler gerçekleştirilmektedir.\nFarklı saat seçenekleri için bilgi@bilet.com'a mail yoluyla başvuru yapabilirsiniz.\nEtkinlik Süresi: 2 Saat\nEtkinlik Mekanı\nHighlights in Cappadocia Workshops – NEVŞEHİR\nGaferli Mahallesi, Müze Cd. No:24, 50180 Göreme/Nevşehir Merkez/Nevşehir\nEtkinlik Yaş Sınırı: 5 Yaş ve Üzeri\nEtkinlik Yerleşimi ve Kapasite\nDÜZEN YOK (Numarasız Oturmalı) – Maksimum 50 kişi\nEtkinlik Kuralları\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77  whatsapp numarasından m",
+            "source_url": "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1620.0,
+              "max_value": 1620.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": "Mozaik Lamba Atölyesi",
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia"
+    ],
+    "external_id": "2430",
+    "category": "activity",
+    "address": "Gaferli Mahallesi, Müze Cd. No:24, 50180 Göreme, Merkez/Nevşehir",
+    "venue": "Highlights in Cappadocia Workshops",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 38.643139,
+    "longitude": 34.828573,
+    "fetched_at": null
+  },
+  {
     "title": "Mozaik Lamba Atölyesi - Highlights in ANTALYA",
     "description": "Mozaik Lamba Atölyesi\nTürk kültürünün en ikonik el sanatlarından biri olan mozaik lamba yapımını uygulamalı ve keyifli bir atölye deneyimiyle keşfedin. Renkli mozaik camlar kullanarak kendi deseninizi oluşturacak, adım adım lambanızı tasarlayıp tamamlayacaksınız. Atölye sonunda el emeğinizle hazırladığınız mozaik lambayı hatıra olarak yanınızda götürürsünüz. Kültürel, yaratıcı ve kalıcı bir deneyim sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nMozaik cam parçalarıyla kişisel desen tasarlama\nLamba yüzeyini adım adım mozaik camlarla kaplama\nGeleneksel el sanatını uygulamalı deneyimleme\nAtölye sonunda yapılan mozaik lambanın teslimi\nKimler Katılabilir?\nYerli-yabancı bireysel katılımcılar, çiftler, arkadaş grupları, aileler...\nÖnemli Bilgiler\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77 whatsapp numarasından mesaj yoluyla yer ayırtılmalıdır.\nAtölyede kullanılan tüm malzemeler tarafımızca sağlanır.\nAtölye sonunda yapılan mozaik lamba katılımcıya aittir.\nEkstra Seçenekler (Opsiyonel)\nFarklı lamba modeli ve boyut seçenekleri mevcuttur.\nTalep halinde ek ücret ile model yükseltme (upgrade) yapılabilir.\nPaketleme & Taşıma\nAtölyede yapılan mozaik lambalar modüler yapıdadır.\nGüvenli taşıma için koruyucu ambalaj ile sarılır.\nKraft torba içinde teslim edilir. Bu sayede seyahat sırasında kolaylıkla taşınabilir.\nEtkinlik Seansları Hakkında\nEtkinlik Günleri\nCUMA GÜNLERİ HARİÇ HAFTANIN HER GÜNÜ Atölyeler yapılmaktadır.\nEtkinlik Saatleri\n10:00 / 12:00 / 14:00 / 16:00 / 18:00 saatlerinde atölyeler gerçekleştirilmektedir.\nFarklı saat seçenekleri için bilgi@bilet.com'a mail yoluyla başvuru yapabilirsiniz.\nEtkinlik Süresi: 2 Saat\nEtkinlik Mekanı\nHighlights in Antalya Workshops – ANTALYA\nEtkinlik Yaş Sınırı: 5 Yaş ve Üzeri\nEtkinlik Yerleşimi ve Kapasite\nDÜZEN YOK (Numarasız Oturmalı) – Maksimum 50 kişi\nEtkinlik Kuralları\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77  whatsapp numarasından mesaj yoluyla rezervasyon yapılmalıdır.\nAtölye tecrübe gere",
     "type": "activity",
@@ -149037,11 +149082,11 @@
     "fetched_at": null
   },
   {
-    "title": "Mozaik Lamba Atölyesi - Highlights in Cappadocia",
-    "description": "Mozaik Lamba Atölyesi\nTürk kültürünün en ikonik el sanatlarından biri olan mozaik lamba yapımını uygulamalı ve keyifli bir atölye deneyimiyle keşfedin. Renkli mozaik camlar kullanarak kendi deseninizi oluşturacak, adım adım lambanızı tasarlayıp tamamlayacaksınız. Atölye sonunda el emeğinizle hazırladığınız mozaik lambayı hatıra olarak yanınızda götürürsünüz. Kültürel, yaratıcı ve kalıcı bir deneyim sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nMozaik cam parçalarıyla kişisel desen tasarlama\nLamba yüzeyini adım adım mozaik camlarla kaplama\nGeleneksel el sanatını uygulamalı deneyimleme\nAtölye sonunda yapılan mozaik lambanın teslimi\nKimler Katılabilir?\nYerli-yabancı bireysel katılımcılar, çiftler, arkadaş grupları, aileler...\nÖnemli Bilgiler\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77 whatsapp numarasından mesaj yoluyla yer ayırtılmalıdır.\nAtölyede kullanılan tüm malzemeler tarafımızca sağlanır.\nAtölye sonunda yapılan mozaik lamba katılımcıya aittir.\nEkstra Seçenekler (Opsiyonel)\nFarklı lamba modeli ve boyut seçenekleri mevcuttur.\nTalep halinde ek ücret ile model yükseltme (upgrade) yapılabilir.\nPaketleme & Taşıma\nAtölyede yapılan mozaik lambalar modüler yapıdadır.\nGüvenli taşıma için koruyucu ambalaj ile sarılır.\nKraft torba içinde teslim edilir. Bu sayede seyahat sırasında kolaylıkla taşınabilir.\nEtkinlik Seansları Hakkında\nEtkinlik Günleri\nHAFTANIN HER GÜNÜ Atölyeler yapılmaktadır.\nEtkinlik Saatleri\n11:00 / 13:00 / 15:00 / 17:00 / 19:00 saatlerinde atölyeler gerçekleştirilmektedir.\nFarklı saat seçenekleri için bilgi@bilet.com'a mail yoluyla başvuru yapabilirsiniz.\nEtkinlik Süresi: 2 Saat\nEtkinlik Mekanı\nHighlights in Cappadocia Workshops – NEVŞEHİR\nGaferli Mahallesi, Müze Cd. No:24, 50180 Göreme/Nevşehir Merkez/Nevşehir\nEtkinlik Yaş Sınırı: 5 Yaş ve Üzeri\nEtkinlik Yerleşimi ve Kapasite\nDÜZEN YOK (Numarasız Oturmalı) – Maksimum 50 kişi\nEtkinlik Kuralları\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77  whatsapp numarasından m",
+    "title": "Vitray Cam Boyama Atölyesi - Highlights in İstanbul",
+    "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
     "type": "activity",
-    "city_name": "Nevşehir",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/mozaik-lamba-atolyesi-highlights-in-cappadocia/highlisghts-mozaik-logo-main.webp",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/vitray-cam-boyama-atolyesi-highlights-in-istanbul/hit-vitray-kapak.webp",
     "occurrences": [
       {
         "start_at_utc": null,
@@ -149049,19 +149094,19 @@
         "local_time": null,
         "local_end_time": null,
         "timezone": "Europe/Istanbul",
-        "venue_name": "Highlights in Cappadocia Workshops",
+        "venue_name": "Highlights in Istanbul Workshops",
         "district": null,
         "sources": [
           {
             "provider": "bilet.com",
-            "external_id": "2430",
-            "title": "Mozaik Lamba Atölyesi - Highlights in Cappadocia",
-            "description": "Mozaik Lamba Atölyesi\nTürk kültürünün en ikonik el sanatlarından biri olan mozaik lamba yapımını uygulamalı ve keyifli bir atölye deneyimiyle keşfedin. Renkli mozaik camlar kullanarak kendi deseninizi oluşturacak, adım adım lambanızı tasarlayıp tamamlayacaksınız. Atölye sonunda el emeğinizle hazırladığınız mozaik lambayı hatıra olarak yanınızda götürürsünüz. Kültürel, yaratıcı ve kalıcı bir deneyim sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nMozaik cam parçalarıyla kişisel desen tasarlama\nLamba yüzeyini adım adım mozaik camlarla kaplama\nGeleneksel el sanatını uygulamalı deneyimleme\nAtölye sonunda yapılan mozaik lambanın teslimi\nKimler Katılabilir?\nYerli-yabancı bireysel katılımcılar, çiftler, arkadaş grupları, aileler...\nÖnemli Bilgiler\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77 whatsapp numarasından mesaj yoluyla yer ayırtılmalıdır.\nAtölyede kullanılan tüm malzemeler tarafımızca sağlanır.\nAtölye sonunda yapılan mozaik lamba katılımcıya aittir.\nEkstra Seçenekler (Opsiyonel)\nFarklı lamba modeli ve boyut seçenekleri mevcuttur.\nTalep halinde ek ücret ile model yükseltme (upgrade) yapılabilir.\nPaketleme & Taşıma\nAtölyede yapılan mozaik lambalar modüler yapıdadır.\nGüvenli taşıma için koruyucu ambalaj ile sarılır.\nKraft torba içinde teslim edilir. Bu sayede seyahat sırasında kolaylıkla taşınabilir.\nEtkinlik Seansları Hakkında\nEtkinlik Günleri\nHAFTANIN HER GÜNÜ Atölyeler yapılmaktadır.\nEtkinlik Saatleri\n11:00 / 13:00 / 15:00 / 17:00 / 19:00 saatlerinde atölyeler gerçekleştirilmektedir.\nFarklı saat seçenekleri için bilgi@bilet.com'a mail yoluyla başvuru yapabilirsiniz.\nEtkinlik Süresi: 2 Saat\nEtkinlik Mekanı\nHighlights in Cappadocia Workshops – NEVŞEHİR\nGaferli Mahallesi, Müze Cd. No:24, 50180 Göreme/Nevşehir Merkez/Nevşehir\nEtkinlik Yaş Sınırı: 5 Yaş ve Üzeri\nEtkinlik Yerleşimi ve Kapasite\nDÜZEN YOK (Numarasız Oturmalı) – Maksimum 50 kişi\nEtkinlik Kuralları\nBu etkinlik rezervasyonludur. Bilet aldıktan sonra +90 532 463 56 77  whatsapp numarasından m",
-            "source_url": "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia",
+            "external_id": "2443",
+            "title": "Vitray Cam Boyama Atölyesi - Highlights in İstanbul",
+            "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
+            "source_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul",
             "deep_link_url": null,
             "price": {
-              "min_value": 1620.0,
-              "max_value": 1620.0,
+              "min_value": 765.0,
+              "max_value": 765.0,
               "text": null,
               "currency": "TRY",
               "is_free": false,
@@ -149078,7 +149123,7 @@
               }
             },
             "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "ticket_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
             "sales_start_at": null,
             "brand_name": "bilet.com",
             "is_official_seller": true
@@ -149088,7 +149133,7 @@
     ],
     "attraction_id": null,
     "attraction_upcoming_count": null,
-    "performer_name": "Mozaik Lamba Atölyesi",
+    "performer_name": "Vitray Cam Boyama Atölyesi",
     "organizer_name": "bilet.com",
     "source": "bilet.com",
     "provider": "bilet.com",
@@ -149100,9 +149145,88 @@
     ],
     "provider_label": "bilet.com",
     "source_urls": [
-      "https://www.bilet.com/etkinlik/mozaik-lamba-atolyesi-highlights-in-cappadocia"
+      "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul"
     ],
-    "external_id": "2430",
+    "external_id": "2443",
+    "category": "activity",
+    "address": "Hacımimi, Lüleci Hendek Cd. no:20/A, 34000 Beyoğlu/İstanbul",
+    "venue": "Highlights in Istanbul Workshops",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.026581,
+    "longitude": 28.97538,
+    "fetched_at": null
+  },
+  {
+    "title": "Vitray Cam Boyama Atölyesi - Highlights in Cappadocia",
+    "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
+    "type": "activity",
+    "city_name": "Nevşehir",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/vitray-cam-boyama-atolyesi-highlights-in-cappadocia/hit-vitray-kapak.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Highlights in Cappadocia Workshops",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2445",
+            "title": "Vitray Cam Boyama Atölyesi - Highlights in Cappadocia",
+            "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
+            "source_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 765.0,
+              "max_value": 765.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": "Vitray Cam Boyama Atölyesi",
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia"
+    ],
+    "external_id": "2445",
     "category": "activity",
     "address": "Gaferli Mahallesi, Müze Cd. No:24, 50180 Göreme, Merkez/Nevşehir",
     "venue": "Highlights in Cappadocia Workshops",
@@ -149192,164 +149316,6 @@
     "thumbnail_url": null,
     "latitude": 36.8943,
     "longitude": 30.701448,
-    "fetched_at": null
-  },
-  {
-    "title": "Vitray Cam Boyama Atölyesi - Highlights in Cappadocia",
-    "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
-    "type": "activity",
-    "city_name": "Nevşehir",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/vitray-cam-boyama-atolyesi-highlights-in-cappadocia/hit-vitray-kapak.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Highlights in Cappadocia Workshops",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2445",
-            "title": "Vitray Cam Boyama Atölyesi - Highlights in Cappadocia",
-            "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
-            "source_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 765.0,
-              "max_value": 765.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": "Vitray Cam Boyama Atölyesi",
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-cappadocia"
-    ],
-    "external_id": "2445",
-    "category": "activity",
-    "address": "Gaferli Mahallesi, Müze Cd. No:24, 50180 Göreme, Merkez/Nevşehir",
-    "venue": "Highlights in Cappadocia Workshops",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 38.643139,
-    "longitude": 34.828573,
-    "fetched_at": null
-  },
-  {
-    "title": "Vitray Cam Boyama Atölyesi - Highlights in İstanbul",
-    "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/vitray-cam-boyama-atolyesi-highlights-in-istanbul/hit-vitray-kapak.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Highlights in Istanbul Workshops",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2443",
-            "title": "Vitray Cam Boyama Atölyesi - Highlights in İstanbul",
-            "description": "Vitray Cam Boyama Atölyesi\nVitray Cam Boyama Atölyesi, geleneksel vitray sanatından ilham alan ancak daha hızlı, pratik ve tamamen uygulamalı bir cam boyama deneyimidir. Kurşunlu vitray yapımındaki cam kesme ve lehim gibi teknik aşamalar bu atölyede yer almaz; katılımcılar hazır hazırlanmış cam yüzey üzerinde doğrudan boyama yaparak kısa sürede tamamlanan, yeni başlayanlar için de uygun bir sanat deneyimi yaşar.\nAtölye, eğitmenin kullanılacak cam yüzeyi, boyaları ve kontürleri tanıtmasıyla başlar. Katılımcı, sunulan tasarım şablonlarından birini seçebilir ya da isterse önceden paylaştığı kendi tasarımıyla çalışabilir; çizim bilmek gerekmez. Ardından vitray görünümünü oluşturan kontür çizgileri belirlenir ve katılımcı, seçtiği renklerle 15–20 cm ölçülerindeki cam yüzeyi boyar. Bu aşama atölyenin en aktif ve keyifli bölümüdür.\nUygulama tamamlandıktan sonra camın kenarları özel bakır folyo ile kaplanarak hem daha estetik hem de daha güvenli bir görünüm kazanır. Ortaya çıkan çalışma, ayaklı standıyla birlikte teslim edilir; böylece ürün masada, rafta veya pencere önünde kolayca sergilenebilir. Çerçeveli sunum isteyen misafirler için çerçeve seçeneği talep üzerine ek ücretle sunulabilir.\nRenkli boyama süreci ve ortaya çıkan vitray görünümü oldukça fotojeniktir; bu yönüyle deneyim bireysel gezginler, çiftler, arkadaş grupları, aileler ve kurumsal ekip etkinlikleri için hem yaratıcı hem de kalıcı bir hatıra ile sonuçlanan pratik bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nHazır cam yüzey üzerine kendi tasarımını renkli boyalarla işleme\nGeleneksel vitray görünümü veren kontür ve renk teknikleri\nBakır folyo kaplı kenarlar ile estetik ve güvenli bitiş\nHazır şablonlardan seçim yapma veya kendi tasarımını getirme imkânı\n1–1,5 saatlik hızlı ve pratik format\nÖnceden deneyim veya çizim yeteneği gerektirmez\nTalep üzerine çerçeveli sunum seçeneği\nDahil Olanlar\nCam yüzey (standart ölçü: 15–20 cm)\nBoya, kontür ve bakır folyo dahil tüm uygulama malzemeleri\nHazır tasarım şablonl",
-            "source_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 765.0,
-              "max_value": 765.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": "Vitray Cam Boyama Atölyesi",
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/vitray-cam-boyama-atolyesi-highlights-in-istanbul"
-    ],
-    "external_id": "2443",
-    "category": "activity",
-    "address": "Hacımimi, Lüleci Hendek Cd. no:20/A, 34000 Beyoğlu/İstanbul",
-    "venue": "Highlights in Istanbul Workshops",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.026581,
-    "longitude": 28.97538,
     "fetched_at": null
   },
   {
@@ -149906,85 +149872,6 @@
     "fetched_at": null
   },
   {
-    "title": "Parfüm Yapım Atölyesi - Highlights in Antalya",
-    "description": "Parfüm Yapım Atölyesi\n90'ın üzerinde premium sentetik esans arasından seçim yap, üst-orta-alt notaları öğren, kendi formülünü oluştur ve %25 esans konsantrasyonuyla hazırlanan 50 ml imza parfümünü kutusuyla yanında götür.\nParfüm Atölyesi, herhangi bir ön bilgi ya da deneyim gerektirmeden herkesin kendi imza kokusunu tasarlayabildiği, tamamen uygulamalı bir koku tasarımı deneyimidir.\nAtölye, koku notaları hakkında kısa bir bilgilendirmeyle başlar. Üst, orta ve alt nota kavramları anlatılır; bu notaların bir parfümde nasıl bir araya geldiği örneklerle gösterilir. Ardından katılımcılar, 90'ın üzerinde premium sentetik esans arasından kendi zevklerine uygun olanları dener — ister ferah ve narenciyeli, ister tatlı ve gourmand, ister odunsu ve baharatlı, ister çiçeksi ya da unisex bir karakter arayan herkes kendi tarzına uygun bir kombinasyon bulabilir.\nKatılımcıların tasarladığı benzersiz formül, dengeli ve homojen bir karışım elde etmek için manyetik karıştırıcıda özel olarak hazırlanır. Hazırlanan parfüm, %25 esans konsantrasyonuyla — pazardaki en yoğun oranlardan biriyle — 50 ml estetik cam şişeye alınır, etiketlenir ve kutulanır. Atölye boyunca misafirlere taze Türk çayı ve lokum ikram edilir.\nKatılımcılar atölyeden yalnızca yeni bir bilgiyle değil, tamamen kendilerine özel, aynı gün teslim edilen bir ürünle ayrılır. Bu yönüyle deneyim; bireysel gezginler, çiftler, arkadaş grupları, aile ziyaretleri ve kurumsal etkinlikler için hem eğlenceli hem de anlamlı bir hediye niteliği taşır.\nEtkinlik Hakkında\nEtkinlik İçeriği\n90'ın üzerinde premium sentetik esans arasından seçim\nÜst, orta ve alt koku notalarını öğrenme\n%25 esans konsantrasyonu ile yoğun ve kalıcı bir formül\nFormülün manyetik karıştırıcıda özel olarak hazırlanması\n50 ml cam şişede, etiketli ve kutulu teslimat — aynı gün elde teslim\nAtölye boyunca taze Türk çayı ve lokum ikramı\nÖnceden deneyim veya koku bilgisi gerektirmez\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\n90'ın üzerinde premium sentetik ",
-    "type": "activity",
-    "city_name": "Antalya",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/parfum-yapim-atolyesi-highlights-in-antalya/hit-parfum-kapak.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Highlights in Antalya Workshops",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2455",
-            "title": "Parfüm Yapım Atölyesi - Highlights in Antalya",
-            "description": "Parfüm Yapım Atölyesi\n90'ın üzerinde premium sentetik esans arasından seçim yap, üst-orta-alt notaları öğren, kendi formülünü oluştur ve %25 esans konsantrasyonuyla hazırlanan 50 ml imza parfümünü kutusuyla yanında götür.\nParfüm Atölyesi, herhangi bir ön bilgi ya da deneyim gerektirmeden herkesin kendi imza kokusunu tasarlayabildiği, tamamen uygulamalı bir koku tasarımı deneyimidir.\nAtölye, koku notaları hakkında kısa bir bilgilendirmeyle başlar. Üst, orta ve alt nota kavramları anlatılır; bu notaların bir parfümde nasıl bir araya geldiği örneklerle gösterilir. Ardından katılımcılar, 90'ın üzerinde premium sentetik esans arasından kendi zevklerine uygun olanları dener — ister ferah ve narenciyeli, ister tatlı ve gourmand, ister odunsu ve baharatlı, ister çiçeksi ya da unisex bir karakter arayan herkes kendi tarzına uygun bir kombinasyon bulabilir.\nKatılımcıların tasarladığı benzersiz formül, dengeli ve homojen bir karışım elde etmek için manyetik karıştırıcıda özel olarak hazırlanır. Hazırlanan parfüm, %25 esans konsantrasyonuyla — pazardaki en yoğun oranlardan biriyle — 50 ml estetik cam şişeye alınır, etiketlenir ve kutulanır. Atölye boyunca misafirlere taze Türk çayı ve lokum ikram edilir.\nKatılımcılar atölyeden yalnızca yeni bir bilgiyle değil, tamamen kendilerine özel, aynı gün teslim edilen bir ürünle ayrılır. Bu yönüyle deneyim; bireysel gezginler, çiftler, arkadaş grupları, aile ziyaretleri ve kurumsal etkinlikler için hem eğlenceli hem de anlamlı bir hediye niteliği taşır.\nEtkinlik Hakkında\nEtkinlik İçeriği\n90'ın üzerinde premium sentetik esans arasından seçim\nÜst, orta ve alt koku notalarını öğrenme\n%25 esans konsantrasyonu ile yoğun ve kalıcı bir formül\nFormülün manyetik karıştırıcıda özel olarak hazırlanması\n50 ml cam şişede, etiketli ve kutulu teslimat — aynı gün elde teslim\nAtölye boyunca taze Türk çayı ve lokum ikramı\nÖnceden deneyim veya koku bilgisi gerektirmez\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\n90'ın üzerinde premium sentetik ",
-            "source_url": "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 1080.0,
-              "max_value": 1080.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": "Parfüm Yapım Atölyesi",
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya"
-    ],
-    "external_id": "2455",
-    "category": "activity",
-    "address": "Tahılpazarı mh. 471. sokak Emel-2 İş Merkezi No:3 K:7 BB: 31 İçkapı: 702, 07040 Muratpaşa/Antalya",
-    "venue": "Highlights in Antalya Workshops",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 36.8943,
-    "longitude": 30.701448,
-    "fetched_at": null
-  },
-  {
     "title": "Parfüm Yapım Atölyesi - Highlights in İstanbul",
     "description": "Parfüm Yapım Atölyesi\n90'ın üzerinde premium sentetik esans arasından seçim yap, üst-orta-alt notaları öğren, kendi formülünü oluştur ve %25 esans konsantrasyonuyla hazırlanan 50 ml imza parfümünü kutusuyla yanında götür.\nParfüm Atölyesi, herhangi bir ön bilgi ya da deneyim gerektirmeden herkesin kendi imza kokusunu tasarlayabildiği, tamamen uygulamalı bir koku tasarımı deneyimidir.\nAtölye, koku notaları hakkında kısa bir bilgilendirmeyle başlar. Üst, orta ve alt nota kavramları anlatılır; bu notaların bir parfümde nasıl bir araya geldiği örneklerle gösterilir. Ardından katılımcılar, 90'ın üzerinde premium sentetik esans arasından kendi zevklerine uygun olanları dener — ister ferah ve narenciyeli, ister tatlı ve gourmand, ister odunsu ve baharatlı, ister çiçeksi ya da unisex bir karakter arayan herkes kendi tarzına uygun bir kombinasyon bulabilir.\nKatılımcıların tasarladığı benzersiz formül, dengeli ve homojen bir karışım elde etmek için manyetik karıştırıcıda özel olarak hazırlanır. Hazırlanan parfüm, %25 esans konsantrasyonuyla — pazardaki en yoğun oranlardan biriyle — 50 ml estetik cam şişeye alınır, etiketlenir ve kutulanır. Atölye boyunca misafirlere taze Türk çayı ve lokum ikram edilir.\nKatılımcılar atölyeden yalnızca yeni bir bilgiyle değil, tamamen kendilerine özel, aynı gün teslim edilen bir ürünle ayrılır. Bu yönüyle deneyim; bireysel gezginler, çiftler, arkadaş grupları, aile ziyaretleri ve kurumsal etkinlikler için hem eğlenceli hem de anlamlı bir hediye niteliği taşır.\nEtkinlik Hakkında\nEtkinlik İçeriği\n90'ın üzerinde premium sentetik esans arasından seçim\nÜst, orta ve alt koku notalarını öğrenme\n%25 esans konsantrasyonu ile yoğun ve kalıcı bir formül\nFormülün manyetik karıştırıcıda özel olarak hazırlanması\n50 ml cam şişede, etiketli ve kutulu teslimat — aynı gün elde teslim\nAtölye boyunca taze Türk çayı ve lokum ikramı\nÖnceden deneyim veya koku bilgisi gerektirmez\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\n90'ın üzerinde premium sentetik ",
     "type": "activity",
@@ -150061,6 +149948,85 @@
     "thumbnail_url": null,
     "latitude": 41.026581,
     "longitude": 28.97538,
+    "fetched_at": null
+  },
+  {
+    "title": "Parfüm Yapım Atölyesi - Highlights in Antalya",
+    "description": "Parfüm Yapım Atölyesi\n90'ın üzerinde premium sentetik esans arasından seçim yap, üst-orta-alt notaları öğren, kendi formülünü oluştur ve %25 esans konsantrasyonuyla hazırlanan 50 ml imza parfümünü kutusuyla yanında götür.\nParfüm Atölyesi, herhangi bir ön bilgi ya da deneyim gerektirmeden herkesin kendi imza kokusunu tasarlayabildiği, tamamen uygulamalı bir koku tasarımı deneyimidir.\nAtölye, koku notaları hakkında kısa bir bilgilendirmeyle başlar. Üst, orta ve alt nota kavramları anlatılır; bu notaların bir parfümde nasıl bir araya geldiği örneklerle gösterilir. Ardından katılımcılar, 90'ın üzerinde premium sentetik esans arasından kendi zevklerine uygun olanları dener — ister ferah ve narenciyeli, ister tatlı ve gourmand, ister odunsu ve baharatlı, ister çiçeksi ya da unisex bir karakter arayan herkes kendi tarzına uygun bir kombinasyon bulabilir.\nKatılımcıların tasarladığı benzersiz formül, dengeli ve homojen bir karışım elde etmek için manyetik karıştırıcıda özel olarak hazırlanır. Hazırlanan parfüm, %25 esans konsantrasyonuyla — pazardaki en yoğun oranlardan biriyle — 50 ml estetik cam şişeye alınır, etiketlenir ve kutulanır. Atölye boyunca misafirlere taze Türk çayı ve lokum ikram edilir.\nKatılımcılar atölyeden yalnızca yeni bir bilgiyle değil, tamamen kendilerine özel, aynı gün teslim edilen bir ürünle ayrılır. Bu yönüyle deneyim; bireysel gezginler, çiftler, arkadaş grupları, aile ziyaretleri ve kurumsal etkinlikler için hem eğlenceli hem de anlamlı bir hediye niteliği taşır.\nEtkinlik Hakkında\nEtkinlik İçeriği\n90'ın üzerinde premium sentetik esans arasından seçim\nÜst, orta ve alt koku notalarını öğrenme\n%25 esans konsantrasyonu ile yoğun ve kalıcı bir formül\nFormülün manyetik karıştırıcıda özel olarak hazırlanması\n50 ml cam şişede, etiketli ve kutulu teslimat — aynı gün elde teslim\nAtölye boyunca taze Türk çayı ve lokum ikramı\nÖnceden deneyim veya koku bilgisi gerektirmez\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\n90'ın üzerinde premium sentetik ",
+    "type": "activity",
+    "city_name": "Antalya",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/parfum-yapim-atolyesi-highlights-in-antalya/hit-parfum-kapak.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Highlights in Antalya Workshops",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2455",
+            "title": "Parfüm Yapım Atölyesi - Highlights in Antalya",
+            "description": "Parfüm Yapım Atölyesi\n90'ın üzerinde premium sentetik esans arasından seçim yap, üst-orta-alt notaları öğren, kendi formülünü oluştur ve %25 esans konsantrasyonuyla hazırlanan 50 ml imza parfümünü kutusuyla yanında götür.\nParfüm Atölyesi, herhangi bir ön bilgi ya da deneyim gerektirmeden herkesin kendi imza kokusunu tasarlayabildiği, tamamen uygulamalı bir koku tasarımı deneyimidir.\nAtölye, koku notaları hakkında kısa bir bilgilendirmeyle başlar. Üst, orta ve alt nota kavramları anlatılır; bu notaların bir parfümde nasıl bir araya geldiği örneklerle gösterilir. Ardından katılımcılar, 90'ın üzerinde premium sentetik esans arasından kendi zevklerine uygun olanları dener — ister ferah ve narenciyeli, ister tatlı ve gourmand, ister odunsu ve baharatlı, ister çiçeksi ya da unisex bir karakter arayan herkes kendi tarzına uygun bir kombinasyon bulabilir.\nKatılımcıların tasarladığı benzersiz formül, dengeli ve homojen bir karışım elde etmek için manyetik karıştırıcıda özel olarak hazırlanır. Hazırlanan parfüm, %25 esans konsantrasyonuyla — pazardaki en yoğun oranlardan biriyle — 50 ml estetik cam şişeye alınır, etiketlenir ve kutulanır. Atölye boyunca misafirlere taze Türk çayı ve lokum ikram edilir.\nKatılımcılar atölyeden yalnızca yeni bir bilgiyle değil, tamamen kendilerine özel, aynı gün teslim edilen bir ürünle ayrılır. Bu yönüyle deneyim; bireysel gezginler, çiftler, arkadaş grupları, aile ziyaretleri ve kurumsal etkinlikler için hem eğlenceli hem de anlamlı bir hediye niteliği taşır.\nEtkinlik Hakkında\nEtkinlik İçeriği\n90'ın üzerinde premium sentetik esans arasından seçim\nÜst, orta ve alt koku notalarını öğrenme\n%25 esans konsantrasyonu ile yoğun ve kalıcı bir formül\nFormülün manyetik karıştırıcıda özel olarak hazırlanması\n50 ml cam şişede, etiketli ve kutulu teslimat — aynı gün elde teslim\nAtölye boyunca taze Türk çayı ve lokum ikramı\nÖnceden deneyim veya koku bilgisi gerektirmez\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\n90'ın üzerinde premium sentetik ",
+            "source_url": "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1080.0,
+              "max_value": 1080.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": "Parfüm Yapım Atölyesi",
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/parfum-yapim-atolyesi-highlights-in-antalya"
+    ],
+    "external_id": "2455",
+    "category": "activity",
+    "address": "Tahılpazarı mh. 471. sokak Emel-2 İş Merkezi No:3 K:7 BB: 31 İçkapı: 702, 07040 Muratpaşa/Antalya",
+    "venue": "Highlights in Antalya Workshops",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 36.8943,
+    "longitude": 30.701448,
     "fetched_at": null
   },
   {
@@ -150301,85 +150267,6 @@
     "fetched_at": null
   },
   {
-    "title": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi - Highlights in İstanbul",
-    "description": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi\nŞef Eşliğinde Simit ve Türk Kahvaltısı Deneyimi, İstanbul'un en ikonik sokak lezzetlerinden biri olan simidi kendi ellerinle hazırladığın, ardından geleneksel bir Türk kahvaltısı sofrasında bir araya geldiğin uygulamalı bir mutfak atölyesidir. Bu deneyim yalnızca yemek yemek üzerine değil, simidin hamurdan sofraya uzanan tüm sürecini aktif olarak deneyimlemek üzerine kuruludur.\nAtölye, profesyonel şef rehberliğinde simit hamurunun yoğrulmasıyla başlar. Katılımcılar hamura kendi elleriyle şekil verir, geleneksel pekmez karışımına batırır ve gevrek bir doku için bol susamla kaplar. Hazırlanan simitler profesyonel fırında pişirilirken, misafirler bu süreci izleme fırsatı bulur; simitler pişerken menemen, acuka ve ev yapımı reçel gibi Türk kahvaltısının vazgeçilmez lezzetleri de öğrenilir ve hazırlanır.\nDeneyim, sıcak simitlerin ve hazırlanan kahvaltılıkların bir araya geldiği ortak bir kahvaltı sofrasında son bulur. Masada peynir, zeytin, domates, salatalık, menemen, acuka, ev yapımı reçel ve sınırsız Türk çayı yer alır. Yaklaşık 2 saat süren bu deneyim; hem uygulamalı bir mutfak dersi hem de sıcak, samimi ve paylaşım odaklı bir Türk kahvaltısı kültürü sunar.\nBu deneyim; bireysel gezginler, çiftler, aileler, arkadaş grupları ve kurumsal etkinlikler için hem eğlenceli hem de İstanbul'un günlük yaşamına dair gerçek bir bağ kuran, unutulmaz bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nProfesyonel şef eşliğinde kendi simit hamurunu yoğurma ve şekillendirme\nGeleneksel pekmez batırma ve susam kaplama tekniklerini öğrenme\nSimitlerin profesyonel fırında pişirilmesini izleme\nMenemen, acuka ve ev yapımı reçel gibi Türk kahvaltısı lezzetlerini öğrenme\nSıcak ve ortak bir kahvaltı sofrasında deneyimi tamamlama\nDeneyim boyunca sınırsız Türk çayı\nÖnceden pişirme deneyimi gerektirmez\nVejetaryen misafirler için uygun içerik\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\nSimit ve kahvaltı için gerekli tüm malzemeler\nProfes",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul/hit-simit-kapak.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Highlights in Istanbul Workshops",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2460",
-            "title": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi - Highlights in İstanbul",
-            "description": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi\nŞef Eşliğinde Simit ve Türk Kahvaltısı Deneyimi, İstanbul'un en ikonik sokak lezzetlerinden biri olan simidi kendi ellerinle hazırladığın, ardından geleneksel bir Türk kahvaltısı sofrasında bir araya geldiğin uygulamalı bir mutfak atölyesidir. Bu deneyim yalnızca yemek yemek üzerine değil, simidin hamurdan sofraya uzanan tüm sürecini aktif olarak deneyimlemek üzerine kuruludur.\nAtölye, profesyonel şef rehberliğinde simit hamurunun yoğrulmasıyla başlar. Katılımcılar hamura kendi elleriyle şekil verir, geleneksel pekmez karışımına batırır ve gevrek bir doku için bol susamla kaplar. Hazırlanan simitler profesyonel fırında pişirilirken, misafirler bu süreci izleme fırsatı bulur; simitler pişerken menemen, acuka ve ev yapımı reçel gibi Türk kahvaltısının vazgeçilmez lezzetleri de öğrenilir ve hazırlanır.\nDeneyim, sıcak simitlerin ve hazırlanan kahvaltılıkların bir araya geldiği ortak bir kahvaltı sofrasında son bulur. Masada peynir, zeytin, domates, salatalık, menemen, acuka, ev yapımı reçel ve sınırsız Türk çayı yer alır. Yaklaşık 2 saat süren bu deneyim; hem uygulamalı bir mutfak dersi hem de sıcak, samimi ve paylaşım odaklı bir Türk kahvaltısı kültürü sunar.\nBu deneyim; bireysel gezginler, çiftler, aileler, arkadaş grupları ve kurumsal etkinlikler için hem eğlenceli hem de İstanbul'un günlük yaşamına dair gerçek bir bağ kuran, unutulmaz bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nProfesyonel şef eşliğinde kendi simit hamurunu yoğurma ve şekillendirme\nGeleneksel pekmez batırma ve susam kaplama tekniklerini öğrenme\nSimitlerin profesyonel fırında pişirilmesini izleme\nMenemen, acuka ve ev yapımı reçel gibi Türk kahvaltısı lezzetlerini öğrenme\nSıcak ve ortak bir kahvaltı sofrasında deneyimi tamamlama\nDeneyim boyunca sınırsız Türk çayı\nÖnceden pişirme deneyimi gerektirmez\nVejetaryen misafirler için uygun içerik\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\nSimit ve kahvaltı için gerekli tüm malzemeler\nProfes",
-            "source_url": "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 1800.0,
-              "max_value": 1800.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi",
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul"
-    ],
-    "external_id": "2460",
-    "category": "activity",
-    "address": "Hacımimi, Lüleci Hendek Cd. no:20/A, 34000 Beyoğlu/İstanbul",
-    "venue": "Highlights in Istanbul Workshops",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 41.026581,
-    "longitude": 28.97538,
-    "fetched_at": null
-  },
-  {
     "title": "Şef Eşliğinde Meze Yapımı Atölyesi - Highlights in İstanbul",
     "description": "​Şef Eşliğinde Meze Yapımı Atölyesi\nMeze Yapımı Atölyesi, Türk mutfağının en sosyal ve paylaşım odaklı yönlerinden biri olan meze kültürünü uygulamalı olarak deneyimlediğin bir mutfak atölyesidir. Bu deneyim yalnızca tadım üzerine kurulu değildir; katılımcılar doğrama, karıştırma, terbiye etme, sos hazırlama, baharat dengesi kurma ve sunum gibi aşamalara profesyonel şef rehberliğinde aktif olarak katılır.\nAtölyede yoğurtlu mezeler, zeytinyağlı mezeler, tahinli karışımlar, sebze bazlı mezeler ve baharatlı ezmeler gibi geleneksel Türk meze çeşitleri hazırlanır; menü mevsime, grup yapısına ve özel taleplere göre değişebilir. Şef, zeytinyağı, yoğurt, tahin ve nar ekşisi gibi malzemelerle doğru sos dengesinin nasıl kurulacağını, baharatın yemeği bastırmadan nasıl destekleyeceğini ve hazırlanan mezelerin estetik şekilde tabaklanmasını adım adım gösterir.\nYaklaşık 2–2,5 saat süren atölyenin sonunda, katılımcılar kendi hazırladıkları mezeleri birlikte, paylaşım odaklı bir tadım masasında tadar. Deneyim, meze kültürünün doğasına uygun olarak sosyal ve keyifli bir sofra paylaşımıyla tamamlanır. Atölye sonrasında hazırlanan mezelerin tarifleri katılımcılarla paylaşılır, böylece deneyim evde de tekrarlanabilir.\nBu deneyim; Türk mutfağını ve sofra kültürünü sadece tadarak değil, uygulayarak öğrenmek isteyen bireysel gezginler, çiftler, arkadaş grupları ve kurumsal etkinlikler için özgün ve sosyal bir aktivite sunar.\nEtkinlik Hakkında\nEtkinlik İçeriği\nGeleneksel Türk mezelerini şef rehberliğinde uygulamalı olarak hazırlama\nDoğrama, sos hazırlama, baharat dengesi ve tabaklama tekniklerini öğrenme\nMevsime ve gruba göre kişiselleştirilebilen meze menüsü\nHazırlanan mezelerin birlikte, paylaşımlı bir sofrada tadılması\nAtölye sonrası tariflerin verilmesi\nÖnceden pişirme deneyimi gerektirmez\nVejetaryen misafirler için uygun içerik\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\nTüm meze malzemeleri (taze sebzeler, baharatlar, zeytinyağı, yoğurt, tahin vb.)\nProfesyonel mutfak ek",
     "type": "activity",
@@ -150459,11 +150346,11 @@
     "fetched_at": null
   },
   {
-    "title": "Tarihi Haliç’te Kano Deneyimi",
-    "description": "Tarihi Haliç’te Kano Deneyimi: Doğa ve Tarihi Yarımada Rotaları\nİstanbul’un tarihi kalbi olan Haliç’te (Altın Boynuz) unutulmaz bir yolculuğa çıkın ve şehri kalabalıklardan uzak, su seviyesinden tamamen farklı bir perspektifle keşfedin. Bu özel kano turu, hem şehri keşfetmek isteyen gezginler hem de İstanbul'u yeniden deneyimlemek isteyenler için tasarlanmış güvenli ve büyüleyici bir aktivitedir. Önceden kürek çekme veya kano deneyiminizin olmasına gerek yok.\nSertifikalı rehberlerimizle, günün hava ve rüzgâr koşullarına göre en güvenli ve keyifli deneyimi sunmak adına sizinle bir araya geliyoruz. Suya inmeden önce, uzman ekibimiz tarafından verilen kısa ve kapsamlı temel kürek çekme ile güvenlik bilgilendirmesi sayesinde kendinizi tamamen güvende hissedeceksiniz.\nKatılım Sağlanacak Seans/Saat için Rezervasyon Zorunludur! Rezervasyon yapılmayan biletler kullanılamaz.\nREZERVASYON NUMARASI: 0533 167 62 71\nEtkinlik İçeriği ve Rotalar\nO günkü rüzgâr ve su koşullarının uygunluğuna göre, size İstanbul'un en güzel manzaralarını sunacak olan aşağıdaki iki benzersiz rotamızdan birini gerçekleştiriyoruz:\n1. Eyüp & Doğa Rotası: Haliç'in en dingin sularında, doğayla ve tarihle iç içe, huzurlu bir parkur.\nTarihi Feshane & Eyüpsultan Camii: Kıyı boyunca yükselen tarihi ve manevi atmosfer.\nPierre Loti Tepesi: Haliç'e tepeden bakan ikonik tepeye sudan eşsiz bir bakış.\nTavşan Adası: Bünyesinde tavşan, kaz ve ördek gibi canlıların yaşadığı doğal adacığın etrafında huzurlu bir sürüş.\n2. Galata & Tarihi Yarımada Rotası: İstanbul'un simge yapılarını su seviyesinden izleyeceğiniz panoramik ve ikonik bir rota.\nHaliç Tersanesi: Dünyanın yaşayan en eski aktif tersanelerinden birinin tarihi dokusu.\nBulgar Demir Kilisesi (St. Stephen): Tamamı dökme demirden yapılmış dünyadaki tek kilisenin muhteşem mimarisi.\nFener Rum Lisesi: Haliç sırtlarında yükselen görkemli kırmızı tuğlalı yapı.\nTarihi Balat Evleri: Kıyı boyunca sıralanan rengârenk ve nostaljik İstanbul sokakları.\nGalata Kulesi & Galata Kö",
+    "title": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi - Highlights in İstanbul",
+    "description": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi\nŞef Eşliğinde Simit ve Türk Kahvaltısı Deneyimi, İstanbul'un en ikonik sokak lezzetlerinden biri olan simidi kendi ellerinle hazırladığın, ardından geleneksel bir Türk kahvaltısı sofrasında bir araya geldiğin uygulamalı bir mutfak atölyesidir. Bu deneyim yalnızca yemek yemek üzerine değil, simidin hamurdan sofraya uzanan tüm sürecini aktif olarak deneyimlemek üzerine kuruludur.\nAtölye, profesyonel şef rehberliğinde simit hamurunun yoğrulmasıyla başlar. Katılımcılar hamura kendi elleriyle şekil verir, geleneksel pekmez karışımına batırır ve gevrek bir doku için bol susamla kaplar. Hazırlanan simitler profesyonel fırında pişirilirken, misafirler bu süreci izleme fırsatı bulur; simitler pişerken menemen, acuka ve ev yapımı reçel gibi Türk kahvaltısının vazgeçilmez lezzetleri de öğrenilir ve hazırlanır.\nDeneyim, sıcak simitlerin ve hazırlanan kahvaltılıkların bir araya geldiği ortak bir kahvaltı sofrasında son bulur. Masada peynir, zeytin, domates, salatalık, menemen, acuka, ev yapımı reçel ve sınırsız Türk çayı yer alır. Yaklaşık 2 saat süren bu deneyim; hem uygulamalı bir mutfak dersi hem de sıcak, samimi ve paylaşım odaklı bir Türk kahvaltısı kültürü sunar.\nBu deneyim; bireysel gezginler, çiftler, aileler, arkadaş grupları ve kurumsal etkinlikler için hem eğlenceli hem de İstanbul'un günlük yaşamına dair gerçek bir bağ kuran, unutulmaz bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nProfesyonel şef eşliğinde kendi simit hamurunu yoğurma ve şekillendirme\nGeleneksel pekmez batırma ve susam kaplama tekniklerini öğrenme\nSimitlerin profesyonel fırında pişirilmesini izleme\nMenemen, acuka ve ev yapımı reçel gibi Türk kahvaltısı lezzetlerini öğrenme\nSıcak ve ortak bir kahvaltı sofrasında deneyimi tamamlama\nDeneyim boyunca sınırsız Türk çayı\nÖnceden pişirme deneyimi gerektirmez\nVejetaryen misafirler için uygun içerik\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\nSimit ve kahvaltı için gerekli tüm malzemeler\nProfes",
     "type": "activity",
     "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/biletcom/tarihi-halic-te-kano-deneyimi/kano-halic-mobil.webp",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul/hit-simit-kapak.webp",
     "occurrences": [
       {
         "start_at_utc": null,
@@ -150471,19 +150358,19 @@
         "local_time": null,
         "local_end_time": null,
         "timezone": "Europe/Istanbul",
-        "venue_name": "Heyamola Rowing Club",
+        "venue_name": "Highlights in Istanbul Workshops",
         "district": null,
         "sources": [
           {
             "provider": "bilet.com",
-            "external_id": "2473",
-            "title": "Tarihi Haliç’te Kano Deneyimi",
-            "description": "Tarihi Haliç’te Kano Deneyimi: Doğa ve Tarihi Yarımada Rotaları\nİstanbul’un tarihi kalbi olan Haliç’te (Altın Boynuz) unutulmaz bir yolculuğa çıkın ve şehri kalabalıklardan uzak, su seviyesinden tamamen farklı bir perspektifle keşfedin. Bu özel kano turu, hem şehri keşfetmek isteyen gezginler hem de İstanbul'u yeniden deneyimlemek isteyenler için tasarlanmış güvenli ve büyüleyici bir aktivitedir. Önceden kürek çekme veya kano deneyiminizin olmasına gerek yok.\nSertifikalı rehberlerimizle, günün hava ve rüzgâr koşullarına göre en güvenli ve keyifli deneyimi sunmak adına sizinle bir araya geliyoruz. Suya inmeden önce, uzman ekibimiz tarafından verilen kısa ve kapsamlı temel kürek çekme ile güvenlik bilgilendirmesi sayesinde kendinizi tamamen güvende hissedeceksiniz.\nKatılım Sağlanacak Seans/Saat için Rezervasyon Zorunludur! Rezervasyon yapılmayan biletler kullanılamaz.\nREZERVASYON NUMARASI: 0533 167 62 71\nEtkinlik İçeriği ve Rotalar\nO günkü rüzgâr ve su koşullarının uygunluğuna göre, size İstanbul'un en güzel manzaralarını sunacak olan aşağıdaki iki benzersiz rotamızdan birini gerçekleştiriyoruz:\n1. Eyüp & Doğa Rotası: Haliç'in en dingin sularında, doğayla ve tarihle iç içe, huzurlu bir parkur.\nTarihi Feshane & Eyüpsultan Camii: Kıyı boyunca yükselen tarihi ve manevi atmosfer.\nPierre Loti Tepesi: Haliç'e tepeden bakan ikonik tepeye sudan eşsiz bir bakış.\nTavşan Adası: Bünyesinde tavşan, kaz ve ördek gibi canlıların yaşadığı doğal adacığın etrafında huzurlu bir sürüş.\n2. Galata & Tarihi Yarımada Rotası: İstanbul'un simge yapılarını su seviyesinden izleyeceğiniz panoramik ve ikonik bir rota.\nHaliç Tersanesi: Dünyanın yaşayan en eski aktif tersanelerinden birinin tarihi dokusu.\nBulgar Demir Kilisesi (St. Stephen): Tamamı dökme demirden yapılmış dünyadaki tek kilisenin muhteşem mimarisi.\nFener Rum Lisesi: Haliç sırtlarında yükselen görkemli kırmızı tuğlalı yapı.\nTarihi Balat Evleri: Kıyı boyunca sıralanan rengârenk ve nostaljik İstanbul sokakları.\nGalata Kulesi & Galata Kö",
-            "source_url": "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi",
+            "external_id": "2460",
+            "title": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi - Highlights in İstanbul",
+            "description": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi\nŞef Eşliğinde Simit ve Türk Kahvaltısı Deneyimi, İstanbul'un en ikonik sokak lezzetlerinden biri olan simidi kendi ellerinle hazırladığın, ardından geleneksel bir Türk kahvaltısı sofrasında bir araya geldiğin uygulamalı bir mutfak atölyesidir. Bu deneyim yalnızca yemek yemek üzerine değil, simidin hamurdan sofraya uzanan tüm sürecini aktif olarak deneyimlemek üzerine kuruludur.\nAtölye, profesyonel şef rehberliğinde simit hamurunun yoğrulmasıyla başlar. Katılımcılar hamura kendi elleriyle şekil verir, geleneksel pekmez karışımına batırır ve gevrek bir doku için bol susamla kaplar. Hazırlanan simitler profesyonel fırında pişirilirken, misafirler bu süreci izleme fırsatı bulur; simitler pişerken menemen, acuka ve ev yapımı reçel gibi Türk kahvaltısının vazgeçilmez lezzetleri de öğrenilir ve hazırlanır.\nDeneyim, sıcak simitlerin ve hazırlanan kahvaltılıkların bir araya geldiği ortak bir kahvaltı sofrasında son bulur. Masada peynir, zeytin, domates, salatalık, menemen, acuka, ev yapımı reçel ve sınırsız Türk çayı yer alır. Yaklaşık 2 saat süren bu deneyim; hem uygulamalı bir mutfak dersi hem de sıcak, samimi ve paylaşım odaklı bir Türk kahvaltısı kültürü sunar.\nBu deneyim; bireysel gezginler, çiftler, aileler, arkadaş grupları ve kurumsal etkinlikler için hem eğlenceli hem de İstanbul'un günlük yaşamına dair gerçek bir bağ kuran, unutulmaz bir aktivitedir.\nEtkinlik Hakkında\nEtkinlik İçeriği\nProfesyonel şef eşliğinde kendi simit hamurunu yoğurma ve şekillendirme\nGeleneksel pekmez batırma ve susam kaplama tekniklerini öğrenme\nSimitlerin profesyonel fırında pişirilmesini izleme\nMenemen, acuka ve ev yapımı reçel gibi Türk kahvaltısı lezzetlerini öğrenme\nSıcak ve ortak bir kahvaltı sofrasında deneyimi tamamlama\nDeneyim boyunca sınırsız Türk çayı\nÖnceden pişirme deneyimi gerektirmez\nVejetaryen misafirler için uygun içerik\nTürkçe, İngilizce ve Rusça dil seçenekleri\nDahil Olanlar\nSimit ve kahvaltı için gerekli tüm malzemeler\nProfes",
+            "source_url": "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul",
             "deep_link_url": null,
             "price": {
-              "min_value": 1200.0,
-              "max_value": 1200.0,
+              "min_value": 1800.0,
+              "max_value": 1800.0,
               "text": null,
               "currency": "TRY",
               "is_free": false,
@@ -150500,7 +150387,7 @@
               }
             },
             "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "ticket_url": "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
             "sales_start_at": null,
             "brand_name": "bilet.com",
             "is_official_seller": true
@@ -150510,7 +150397,7 @@
     ],
     "attraction_id": null,
     "attraction_upcoming_count": null,
-    "performer_name": null,
+    "performer_name": "Şef Eşliğinde Simit ve Türk Kahvaltısı Atölyesi",
     "organizer_name": "bilet.com",
     "source": "bilet.com",
     "provider": "bilet.com",
@@ -150522,19 +150409,19 @@
     ],
     "provider_label": "bilet.com",
     "source_urls": [
-      "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi"
+      "https://www.bilet.com/etkinlik/sef-esliginde-simit-ve-turk-kahvaltisi-atolyesi-highlights-in-istanbul"
     ],
-    "external_id": "2473",
+    "external_id": "2460",
     "category": "activity",
-    "address": "Nişancı, Yavedut Cd., 34060 Eyüpsultan/İstanbul",
-    "venue": "Heyamola Rowing Club",
+    "address": "Hacımimi, Lüleci Hendek Cd. no:20/A, 34000 Beyoğlu/İstanbul",
+    "venue": "Highlights in Istanbul Workshops",
     "link": null,
     "source_url": null,
     "ticket_info": null,
     "ticket_url": null,
     "thumbnail_url": null,
-    "latitude": 41.043241,
-    "longitude": 28.936549,
+    "latitude": 41.026581,
+    "longitude": 28.97538,
     "fetched_at": null
   },
   {
@@ -150614,6 +150501,85 @@
     "thumbnail_url": null,
     "latitude": 41.000515,
     "longitude": 29.054361,
+    "fetched_at": null
+  },
+  {
+    "title": "Tarihi Haliç’te Kano Deneyimi",
+    "description": "Tarihi Haliç’te Kano Deneyimi: Doğa ve Tarihi Yarımada Rotaları\nİstanbul’un tarihi kalbi olan Haliç’te (Altın Boynuz) unutulmaz bir yolculuğa çıkın ve şehri kalabalıklardan uzak, su seviyesinden tamamen farklı bir perspektifle keşfedin. Bu özel kano turu, hem şehri keşfetmek isteyen gezginler hem de İstanbul'u yeniden deneyimlemek isteyenler için tasarlanmış güvenli ve büyüleyici bir aktivitedir. Önceden kürek çekme veya kano deneyiminizin olmasına gerek yok.\nSertifikalı rehberlerimizle, günün hava ve rüzgâr koşullarına göre en güvenli ve keyifli deneyimi sunmak adına sizinle bir araya geliyoruz. Suya inmeden önce, uzman ekibimiz tarafından verilen kısa ve kapsamlı temel kürek çekme ile güvenlik bilgilendirmesi sayesinde kendinizi tamamen güvende hissedeceksiniz.\nKatılım Sağlanacak Seans/Saat için Rezervasyon Zorunludur! Rezervasyon yapılmayan biletler kullanılamaz.\nREZERVASYON NUMARASI: 0533 167 62 71\nEtkinlik İçeriği ve Rotalar\nO günkü rüzgâr ve su koşullarının uygunluğuna göre, size İstanbul'un en güzel manzaralarını sunacak olan aşağıdaki iki benzersiz rotamızdan birini gerçekleştiriyoruz:\n1. Eyüp & Doğa Rotası: Haliç'in en dingin sularında, doğayla ve tarihle iç içe, huzurlu bir parkur.\nTarihi Feshane & Eyüpsultan Camii: Kıyı boyunca yükselen tarihi ve manevi atmosfer.\nPierre Loti Tepesi: Haliç'e tepeden bakan ikonik tepeye sudan eşsiz bir bakış.\nTavşan Adası: Bünyesinde tavşan, kaz ve ördek gibi canlıların yaşadığı doğal adacığın etrafında huzurlu bir sürüş.\n2. Galata & Tarihi Yarımada Rotası: İstanbul'un simge yapılarını su seviyesinden izleyeceğiniz panoramik ve ikonik bir rota.\nHaliç Tersanesi: Dünyanın yaşayan en eski aktif tersanelerinden birinin tarihi dokusu.\nBulgar Demir Kilisesi (St. Stephen): Tamamı dökme demirden yapılmış dünyadaki tek kilisenin muhteşem mimarisi.\nFener Rum Lisesi: Haliç sırtlarında yükselen görkemli kırmızı tuğlalı yapı.\nTarihi Balat Evleri: Kıyı boyunca sıralanan rengârenk ve nostaljik İstanbul sokakları.\nGalata Kulesi & Galata Kö",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/biletcom/tarihi-halic-te-kano-deneyimi/kano-halic-mobil.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Heyamola Rowing Club",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "2473",
+            "title": "Tarihi Haliç’te Kano Deneyimi",
+            "description": "Tarihi Haliç’te Kano Deneyimi: Doğa ve Tarihi Yarımada Rotaları\nİstanbul’un tarihi kalbi olan Haliç’te (Altın Boynuz) unutulmaz bir yolculuğa çıkın ve şehri kalabalıklardan uzak, su seviyesinden tamamen farklı bir perspektifle keşfedin. Bu özel kano turu, hem şehri keşfetmek isteyen gezginler hem de İstanbul'u yeniden deneyimlemek isteyenler için tasarlanmış güvenli ve büyüleyici bir aktivitedir. Önceden kürek çekme veya kano deneyiminizin olmasına gerek yok.\nSertifikalı rehberlerimizle, günün hava ve rüzgâr koşullarına göre en güvenli ve keyifli deneyimi sunmak adına sizinle bir araya geliyoruz. Suya inmeden önce, uzman ekibimiz tarafından verilen kısa ve kapsamlı temel kürek çekme ile güvenlik bilgilendirmesi sayesinde kendinizi tamamen güvende hissedeceksiniz.\nKatılım Sağlanacak Seans/Saat için Rezervasyon Zorunludur! Rezervasyon yapılmayan biletler kullanılamaz.\nREZERVASYON NUMARASI: 0533 167 62 71\nEtkinlik İçeriği ve Rotalar\nO günkü rüzgâr ve su koşullarının uygunluğuna göre, size İstanbul'un en güzel manzaralarını sunacak olan aşağıdaki iki benzersiz rotamızdan birini gerçekleştiriyoruz:\n1. Eyüp & Doğa Rotası: Haliç'in en dingin sularında, doğayla ve tarihle iç içe, huzurlu bir parkur.\nTarihi Feshane & Eyüpsultan Camii: Kıyı boyunca yükselen tarihi ve manevi atmosfer.\nPierre Loti Tepesi: Haliç'e tepeden bakan ikonik tepeye sudan eşsiz bir bakış.\nTavşan Adası: Bünyesinde tavşan, kaz ve ördek gibi canlıların yaşadığı doğal adacığın etrafında huzurlu bir sürüş.\n2. Galata & Tarihi Yarımada Rotası: İstanbul'un simge yapılarını su seviyesinden izleyeceğiniz panoramik ve ikonik bir rota.\nHaliç Tersanesi: Dünyanın yaşayan en eski aktif tersanelerinden birinin tarihi dokusu.\nBulgar Demir Kilisesi (St. Stephen): Tamamı dökme demirden yapılmış dünyadaki tek kilisenin muhteşem mimarisi.\nFener Rum Lisesi: Haliç sırtlarında yükselen görkemli kırmızı tuğlalı yapı.\nTarihi Balat Evleri: Kıyı boyunca sıralanan rengârenk ve nostaljik İstanbul sokakları.\nGalata Kulesi & Galata Kö",
+            "source_url": "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1200.0,
+              "max_value": 1200.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/tarihi-halic-te-kano-deneyimi"
+    ],
+    "external_id": "2473",
+    "category": "activity",
+    "address": "Nişancı, Yavedut Cd., 34060 Eyüpsultan/İstanbul",
+    "venue": "Heyamola Rowing Club",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 41.043241,
+    "longitude": 28.936549,
     "fetched_at": null
   },
   {
@@ -150854,85 +150820,6 @@
     "fetched_at": null
   },
   {
-    "title": "Aslan Park",
-    "description": "Vahşi doğanın en güçlü, ihtişamlı ve büyüleyici yırtıcıları ile tanışmaya hazır mısın?\nBüyük kedigillerin dünyasını daha yakından keşfetmek için Bilet.com'a özel indirimli biletler seni bekliyor!",
-    "type": "activity",
-    "city_name": "İstanbul",
-    "image_url": "https://static.bilet.com/images/vialand/viasea/viasea-aslanpark/aslanpark-akvaryum-tek-fiyat.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "Aslan Park Tuzla",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "37",
-            "title": "Aslan Park",
-            "description": "Vahşi doğanın en güçlü, ihtişamlı ve büyüleyici yırtıcıları ile tanışmaya hazır mısın?\nBüyük kedigillerin dünyasını daha yakından keşfetmek için Bilet.com'a özel indirimli biletler seni bekliyor!",
-            "source_url": "https://www.bilet.com/etkinlik/viasea-aslanpark",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 1099.0,
-              "max_value": 1099.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/viasea-aslanpark?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/viasea-aslanpark"
-    ],
-    "external_id": "37",
-    "category": "activity",
-    "address": "Cami, Balıkçılar Sk. U Blok No:20 D:U, 34940 Tuzla/İstanbul",
-    "venue": "Aslan Park Tuzla",
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": 40.818068,
-    "longitude": 29.317668,
-    "fetched_at": null
-  },
-  {
     "title": "Antalya Aquarium",
     "description": "Dünyanın en büyük tünel akvaryumunda yürümeye hazır mısınız? 40'dan fazla tematik akvaryum ve Snow World, WildPark, Face2Face ve Oceanride XD Cinema gibi büyüleyici alanları keşfedin!",
     "type": "activity",
@@ -151009,6 +150896,85 @@
     "thumbnail_url": null,
     "latitude": 36.879227,
     "longitude": 30.660247,
+    "fetched_at": null
+  },
+  {
+    "title": "Aslan Park",
+    "description": "Vahşi doğanın en güçlü, ihtişamlı ve büyüleyici yırtıcıları ile tanışmaya hazır mısın?\nBüyük kedigillerin dünyasını daha yakından keşfetmek için Bilet.com'a özel indirimli biletler seni bekliyor!",
+    "type": "activity",
+    "city_name": "İstanbul",
+    "image_url": "https://static.bilet.com/images/vialand/viasea/viasea-aslanpark/aslanpark-akvaryum-tek-fiyat.webp",
+    "occurrences": [
+      {
+        "start_at_utc": null,
+        "local_date": "2099-12-31",
+        "local_time": null,
+        "local_end_time": null,
+        "timezone": "Europe/Istanbul",
+        "venue_name": "Aslan Park Tuzla",
+        "district": null,
+        "sources": [
+          {
+            "provider": "bilet.com",
+            "external_id": "37",
+            "title": "Aslan Park",
+            "description": "Vahşi doğanın en güçlü, ihtişamlı ve büyüleyici yırtıcıları ile tanışmaya hazır mısın?\nBüyük kedigillerin dünyasını daha yakından keşfetmek için Bilet.com'a özel indirimli biletler seni bekliyor!",
+            "source_url": "https://www.bilet.com/etkinlik/viasea-aslanpark",
+            "deep_link_url": null,
+            "price": {
+              "min_value": 1099.0,
+              "max_value": 1099.0,
+              "text": null,
+              "currency": "TRY",
+              "is_free": false,
+              "is_unknown": false,
+              "resolution": {
+                "strategy": "provider",
+                "confidence": 1.0,
+                "legal_mode": "unknown",
+                "source": "bilet.com",
+                "is_authoritative": true,
+                "is_derived": false,
+                "requires_terms_review": false,
+                "note": null
+              }
+            },
+            "ticket_status": "on_sale",
+            "ticket_url": "https://www.bilet.com/etkinlik/viasea-aslanpark?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
+            "sales_start_at": null,
+            "brand_name": "bilet.com",
+            "is_official_seller": true
+          }
+        ]
+      }
+    ],
+    "attraction_id": null,
+    "attraction_upcoming_count": null,
+    "performer_name": null,
+    "organizer_name": "bilet.com",
+    "source": "bilet.com",
+    "provider": "bilet.com",
+    "providers": [
+      "bilet.com"
+    ],
+    "provider_tags": [
+      "bilet.com"
+    ],
+    "provider_label": "bilet.com",
+    "source_urls": [
+      "https://www.bilet.com/etkinlik/viasea-aslanpark"
+    ],
+    "external_id": "37",
+    "category": "activity",
+    "address": "Cami, Balıkçılar Sk. U Blok No:20 D:U, 34940 Tuzla/İstanbul",
+    "venue": "Aslan Park Tuzla",
+    "link": null,
+    "source_url": null,
+    "ticket_info": null,
+    "ticket_url": null,
+    "thumbnail_url": null,
+    "latitude": 40.818068,
+    "longitude": 29.317668,
     "fetched_at": null
   },
   {
@@ -151325,322 +151291,6 @@
     "thumbnail_url": null,
     "latitude": 41.016801,
     "longitude": 29.065396,
-    "fetched_at": null
-  },
-  {
-    "title": "Çağan Şengül",
-    "description": "Çağan Şengül, IF Performance Hall sahnesinde. Çağan Şengül biletleri Bilet.com'da.",
-    "type": "concert",
-    "city_name": "Bilinmeyen Şehir",
-    "image_url": "https://static.bilet.com/images/vialand/iticket/cagan-sengul-if-performance-hall-tunus/photos/cagan-sengul.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2465",
-            "title": "Çağan Şengül",
-            "description": "Çağan Şengül, IF Performance Hall sahnesinde. Çağan Şengül biletleri Bilet.com'da.",
-            "source_url": "https://www.bilet.com/etkinlik/cagan-sengul-if-performance-hall-tunus",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 550.0,
-              "max_value": 1100.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/cagan-sengul-if-performance-hall-tunus?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/cagan-sengul-if-performance-hall-tunus"
-    ],
-    "external_id": "2465",
-    "category": "concert",
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "Ali Aydoğdu",
-    "description": "Ali Aydoğdu 10 Kasım'da IF Performance Hall Tunus'ta! Konser biletleri Bilet.com seni bekliyor!",
-    "type": "concert",
-    "city_name": "Bilinmeyen Şehir",
-    "image_url": "https://static.bilet.com/images/vialand/iticket/ali-aydogdu-if-performance-hall-tunus/photos/ali-aydogdu.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2464",
-            "title": "Ali Aydoğdu",
-            "description": "Ali Aydoğdu 10 Kasım'da IF Performance Hall Tunus'ta! Konser biletleri Bilet.com seni bekliyor!",
-            "source_url": "https://www.bilet.com/etkinlik/ali-aydogdu-if-performance-hall-tunus",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 250.0,
-              "max_value": 500.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/ali-aydogdu-if-performance-hall-tunus?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/ali-aydogdu-if-performance-hall-tunus"
-    ],
-    "external_id": "2464",
-    "category": "concert",
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "Emre Fel",
-    "description": "Emre Fel şarkılarını dinleyeceğiniz eşsiz bir konser sizleri bekliyor, 1 Kasım akşamı Adana Çukurova Üniversitesi Amfi Tiyatrosu'nda.",
-    "type": "concert",
-    "city_name": "Bilinmeyen Şehir",
-    "image_url": "https://static.bilet.com/images/vialand/iticket/emre-fel-cukurova-universitesi-acikhava-tiyatrosu-adana/photos/emre-fel.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2466",
-            "title": "Emre Fel",
-            "description": "Emre Fel şarkılarını dinleyeceğiniz eşsiz bir konser sizleri bekliyor, 1 Kasım akşamı Adana Çukurova Üniversitesi Amfi Tiyatrosu'nda.",
-            "source_url": "https://www.bilet.com/etkinlik/emre-fel-cukurova-universitesi-acikhava-tiyatrosu-adana",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 396.0,
-              "max_value": 2200.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/emre-fel-cukurova-universitesi-acikhava-tiyatrosu-adana?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/emre-fel-cukurova-universitesi-acikhava-tiyatrosu-adana"
-    ],
-    "external_id": "2466",
-    "category": "concert",
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
-    "fetched_at": null
-  },
-  {
-    "title": "KARM6",
-    "description": "KARM6, 27 Kasım 2026 Cuma akşamı Adana Çukurova Üniversitesi Kongre Salonu'nda hayranlarıyla buluşuyor!",
-    "type": "concert",
-    "city_name": "Bilinmeyen Şehir",
-    "image_url": "https://static.bilet.com/images/vialand/iticket/karm6-cukurova-universitesi-kongre-salonu/photos/karm6-adana.webp",
-    "occurrences": [
-      {
-        "start_at_utc": null,
-        "local_date": "2099-12-31",
-        "local_time": null,
-        "local_end_time": null,
-        "timezone": "Europe/Istanbul",
-        "venue_name": "",
-        "district": null,
-        "sources": [
-          {
-            "provider": "bilet.com",
-            "external_id": "2470",
-            "title": "KARM6",
-            "description": "KARM6, 27 Kasım 2026 Cuma akşamı Adana Çukurova Üniversitesi Kongre Salonu'nda hayranlarıyla buluşuyor!",
-            "source_url": "https://www.bilet.com/etkinlik/karm6-cukurova-universitesi-kongre-salonu",
-            "deep_link_url": null,
-            "price": {
-              "min_value": 990.0,
-              "max_value": 990.0,
-              "text": null,
-              "currency": "TRY",
-              "is_free": false,
-              "is_unknown": false,
-              "resolution": {
-                "strategy": "provider",
-                "confidence": 1.0,
-                "legal_mode": "unknown",
-                "source": "bilet.com",
-                "is_authoritative": true,
-                "is_derived": false,
-                "requires_terms_review": false,
-                "note": null
-              }
-            },
-            "ticket_status": "on_sale",
-            "ticket_url": "https://www.bilet.com/etkinlik/karm6-cukurova-universitesi-kongre-salonu?referrer=LOKALIZEAPP&utm_source=www.lokalize.app&utm_medium=affiliate&utm_campaign=affiliate_partnership",
-            "sales_start_at": null,
-            "brand_name": "bilet.com",
-            "is_official_seller": true
-          }
-        ]
-      }
-    ],
-    "attraction_id": null,
-    "attraction_upcoming_count": null,
-    "performer_name": null,
-    "organizer_name": "bilet.com",
-    "source": "bilet.com",
-    "provider": "bilet.com",
-    "providers": [
-      "bilet.com"
-    ],
-    "provider_tags": [
-      "bilet.com"
-    ],
-    "provider_label": "bilet.com",
-    "source_urls": [
-      "https://www.bilet.com/etkinlik/karm6-cukurova-universitesi-kongre-salonu"
-    ],
-    "external_id": "2470",
-    "category": "concert",
-    "address": null,
-    "venue": null,
-    "link": null,
-    "source_url": null,
-    "ticket_info": null,
-    "ticket_url": null,
-    "thumbnail_url": null,
-    "latitude": null,
-    "longitude": null,
     "fetched_at": null
   },
   {
