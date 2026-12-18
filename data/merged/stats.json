@@ -1,17 +1,17 @@
 {
-  "total_events": 3356,
-  "total_events_before_dedup": 7550,
-  "total_events_after_dedup": 3356,
+  "total_events": 3348,
+  "total_events_before_dedup": 7542,
+  "total_events_after_dedup": 3348,
   "ticketmaster_count": 1358,
   "municipal_count": 34,
   "serpapi_count": 12,
-  "biletimgo_count": 225,
+  "biletimgo_count": 217,
   "biletcom_count": 70,
   "biletinial_count": 5851,
   "overlap_count": 4194,
   "multi_provider_event_count": 491,
   "provider_combo_counts": {
-    "BiletimGO": 219,
+    "BiletimGO": 211,
     "BiletimGO+Biletinial": 5,
     "Biletinial": 1658,
     "MunicipalRSS": 5,
@@ -33,9 +33,9 @@
     "Ticketmaster": 873,
     "Ticketmaster+Biletinial": 485,
     "bilet.com": 70,
-    "biletimGO": 219,
+    "biletimGO": 211,
     "biletimGO+Biletinial": 5,
     "İBB": 5
   },
-  "last_merge": "2026-12-18T05:32:46.259042+00:00"
+  "last_merge": "2026-12-18T05:42:46.851799+00:00"
 }
