@@ -1,19 +1,20 @@
 {
   "total_events": 3268,
-  "total_events_before_dedup": 7819,
+  "total_events_before_dedup": 7821,
   "total_events_after_dedup": 3268,
   "ticketmaster_count": 1281,
   "municipal_count": 28,
   "serpapi_count": 12,
   "biletimgo_count": 266,
-  "biletcom_count": 75,
+  "biletcom_count": 77,
   "biletinial_count": 6157,
-  "overlap_count": 4551,
-  "multi_provider_event_count": 475,
+  "overlap_count": 4553,
+  "multi_provider_event_count": 477,
   "provider_combo_counts": {
     "BiletimGO": 252,
     "BiletimGO+Biletinial": 8,
-    "Biletinial": 1612,
+    "Biletinial": 1610,
+    "Biletinial+bilet.com": 2,
     "MunicipalRSS": 5,
     "MunicipalWeb": 23,
     "SerpAPIEvents": 12,
@@ -23,7 +24,8 @@
   },
   "provider_tag_combo_counts": {
     "Beylikdüzü Belediyesi": 3,
-    "Biletinial": 1612,
+    "Biletinial": 1610,
+    "Biletinial+bilet.com": 2,
     "Fatih Belediyesi": 2,
     "Google": 12,
     "Küçükçekmece Belediyesi": 17,
@@ -35,5 +37,5 @@
     "Çatalca Belediyesi": 1,
     "İBB": 5
   },
-  "last_merge": "2026-12-23T19:19:16.171090+00:00"
+  "last_merge": "2026-12-23T19:20:08.075980+00:00"
 }
