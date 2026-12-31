@@ -1,17 +1,17 @@
 {
-  "total_events": 3304,
-  "total_events_before_dedup": 8273,
-  "total_events_after_dedup": 3304,
+  "total_events": 3298,
+  "total_events_before_dedup": 8268,
+  "total_events_after_dedup": 3298,
   "ticketmaster_count": 1269,
   "municipal_count": 28,
   "serpapi_count": 12,
-  "biletimgo_count": 248,
+  "biletimgo_count": 243,
   "biletcom_count": 74,
   "biletinial_count": 6642,
-  "overlap_count": 4969,
+  "overlap_count": 4970,
   "multi_provider_event_count": 472,
   "provider_combo_counts": {
-    "BiletimGO": 248,
+    "BiletimGO": 242,
     "Biletinial": 1673,
     "Biletinial+bilet.com": 2,
     "MunicipalRSS": 1,
@@ -32,9 +32,9 @@
     "Ticketmaster": 801,
     "Ticketmaster+Biletinial": 468,
     "bilet.com": 72,
-    "biletimGO": 248,
+    "biletimGO": 242,
     "Çatalca Belediyesi": 1,
     "İBB": 1
   },
-  "last_merge": "2026-12-31T06:28:43.426058+00:00"
+  "last_merge": "2026-12-31T06:58:30.210652+00:00"
 }
