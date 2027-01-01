@@ -1,18 +1,18 @@
 {
-  "total_events": 3248,
-  "total_events_before_dedup": 8340,
-  "total_events_after_dedup": 3248,
+  "total_events": 3250,
+  "total_events_before_dedup": 8347,
+  "total_events_after_dedup": 3250,
   "ticketmaster_count": 1252,
   "municipal_count": 27,
   "serpapi_count": 12,
   "biletimgo_count": 200,
   "biletcom_count": 73,
-  "biletinial_count": 6776,
-  "overlap_count": 5092,
+  "biletinial_count": 6783,
+  "overlap_count": 5097,
   "multi_provider_event_count": 470,
   "provider_combo_counts": {
     "BiletimGO": 199,
-    "Biletinial": 1685,
+    "Biletinial": 1687,
     "Biletinial+bilet.com": 2,
     "MunicipalRSS": 1,
     "MunicipalWeb": 24,
@@ -25,7 +25,7 @@
   "provider_tag_combo_counts": {
     "Beylikdüzü Belediyesi": 6,
     "Beylikdüzü Belediyesi+Biletinial": 2,
-    "Biletinial": 1685,
+    "Biletinial": 1687,
     "Biletinial+bilet.com": 2,
     "Google": 12,
     "Küçükçekmece Belediyesi": 18,
@@ -35,5 +35,5 @@
     "biletimGO": 199,
     "İBB": 1
   },
-  "last_merge": "2027-01-01T06:35:24.580419+00:00"
+  "last_merge": "2027-01-01T07:02:03.527695+00:00"
 }
