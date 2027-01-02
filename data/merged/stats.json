@@ -1,18 +1,18 @@
 {
-  "total_events": 3285,
-  "total_events_before_dedup": 8349,
-  "total_events_after_dedup": 3285,
+  "total_events": 3283,
+  "total_events_before_dedup": 8345,
+  "total_events_after_dedup": 3283,
   "ticketmaster_count": 1258,
   "municipal_count": 53,
   "serpapi_count": 12,
   "biletimgo_count": 203,
   "biletcom_count": 73,
-  "biletinial_count": 6750,
-  "overlap_count": 5064,
+  "biletinial_count": 6746,
+  "overlap_count": 5062,
   "multi_provider_event_count": 468,
   "provider_combo_counts": {
     "BiletimGO": 202,
-    "Biletinial": 1687,
+    "Biletinial": 1685,
     "Biletinial+bilet.com": 1,
     "MunicipalRSS": 1,
     "MunicipalWeb": 50,
@@ -25,7 +25,7 @@
   "provider_tag_combo_counts": {
     "Beylikdüzü Belediyesi": 6,
     "Beylikdüzü Belediyesi+Biletinial": 2,
-    "Biletinial": 1687,
+    "Biletinial": 1685,
     "Biletinial+bilet.com": 1,
     "Fatih Belediyesi": 6,
     "Google": 12,
@@ -37,5 +37,5 @@
     "biletimGO": 202,
     "İBB": 1
   },
-  "last_merge": "2027-01-02T05:53:45.463413+00:00"
+  "last_merge": "2027-01-02T06:19:56.018780+00:00"
 }
